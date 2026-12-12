@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:43:32.642Z",
+  "updatedAt": "2026-12-12T12:54:28.596Z",
   "schedule": "Daily 09:00 KST",
   "source": "auto-free",
   "sendAmounts": [
@@ -75,8 +75,8 @@
   ],
   "rates": {
     "USD": {
-      "midRate": 1326,
-      "fetchedAt": "2026-12-11T12:43:32.642Z",
+      "midRate": 1325,
+      "fetchedAt": "2026-12-12T12:54:28.596Z",
       "services": [
         {
           "id": "wirebarley",
@@ -85,7 +85,7 @@
           "supported": true,
           "fee": 0,
           "spread": 0.49,
-          "appliedRate": 1332,
+          "appliedRate": 1331,
           "speed": "1~3일",
           "promotions": "신규가입 쿠폰 ~$8",
           "note": "50만↑ 무료, 스프레드로 수익",
@@ -95,102 +95,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.49,
-              "appliedRate": 1332,
-              "receivedAmount": 221.47,
+              "appliedRate": 1331,
+              "receivedAmount": 221.64,
               "totalCost": 6470
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 0,
               "spread": 0.49,
-              "appliedRate": 1332,
-              "receivedAmount": 750.75,
+              "appliedRate": 1331,
+              "receivedAmount": 751.31,
               "totalCost": 4900
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 0,
               "spread": 0.49,
-              "appliedRate": 1332,
-              "receivedAmount": 2252.25,
+              "appliedRate": 1331,
+              "receivedAmount": 2253.94,
               "totalCost": 14700
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 0,
               "spread": 0.49,
-              "appliedRate": 1332,
-              "receivedAmount": 3753.75,
+              "appliedRate": 1331,
+              "receivedAmount": 3756.57,
               "totalCost": 24500
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 0,
               "spread": 0.49,
-              "appliedRate": 1332,
-              "receivedAmount": 7507.51,
+              "appliedRate": 1331,
+              "receivedAmount": 7513.15,
               "totalCost": 49000
             }
           },
           "totalCost": 4900,
-          "foreignAmount": 750.75
-        },
-        {
-          "id": "sentbe",
-          "name": "SentBe",
-          "kr": "센트비",
-          "supported": true,
-          "fee": 2500,
-          "spread": 0.603,
-          "appliedRate": 1334,
-          "speed": "5분~2일",
-          "promotions": "6월 150만↑ 이벤트, 토스 연계 수수료 면제",
-          "note": "스탠다드 ₩2500 / 익스프레스 ₩5000",
-          "source": "sentbe-api",
-          "tiers": {
-            "300000": {
-              "sendAmount": 300000,
-              "fee": 2500,
-              "spread": 0.603,
-              "appliedRate": 1334,
-              "receivedAmount": 223.01,
-              "totalCost": 4309
-            },
-            "1000000": {
-              "sendAmount": 1000000,
-              "fee": 2500,
-              "spread": 0.603,
-              "appliedRate": 1334,
-              "receivedAmount": 747.75,
-              "totalCost": 8530
-            },
-            "3000000": {
-              "sendAmount": 3000000,
-              "fee": 2500,
-              "spread": 0.603,
-              "appliedRate": 1334,
-              "receivedAmount": 2247,
-              "totalCost": 20590
-            },
-            "5000000": {
-              "sendAmount": 5000000,
-              "fee": 2500,
-              "spread": 0.603,
-              "appliedRate": 1334,
-              "receivedAmount": 3746.25,
-              "totalCost": 32650
-            },
-            "10000000": {
-              "sendAmount": 10000000,
-              "fee": 2500,
-              "spread": 0.603,
-              "appliedRate": 1334,
-              "receivedAmount": 7494.38,
-              "totalCost": 62800
-            }
-          },
-          "totalCost": 8530,
-          "foreignAmount": 747.75
+          "foreignAmount": 751.31
         },
         {
           "id": "wise",
@@ -199,7 +142,7 @@
           "supported": true,
           "fee": 5000,
           "spread": 0.5,
-          "appliedRate": 1333,
+          "appliedRate": 1332,
           "speed": "—",
           "promotions": "",
           "note": "데이터 미확인",
@@ -209,45 +152,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1333,
-              "receivedAmount": 221.31,
+              "appliedRate": 1332,
+              "receivedAmount": 221.47,
               "totalCost": 6500
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1333,
-              "receivedAmount": 746.44,
+              "appliedRate": 1332,
+              "receivedAmount": 747,
               "totalCost": 10000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1333,
-              "receivedAmount": 2246.81,
+              "appliedRate": 1332,
+              "receivedAmount": 2248.5,
               "totalCost": 20000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1333,
-              "receivedAmount": 3747.19,
+              "appliedRate": 1332,
+              "receivedAmount": 3750,
               "totalCost": 30000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1333,
-              "receivedAmount": 7498.12,
+              "appliedRate": 1332,
+              "receivedAmount": 7503.75,
               "totalCost": 55000
             }
           },
           "totalCost": 10000,
-          "foreignAmount": 746.44
+          "foreignAmount": 747
         },
         {
           "id": "paypal",
@@ -256,7 +199,7 @@
           "supported": true,
           "fee": 5000,
           "spread": 0.5,
-          "appliedRate": 1333,
+          "appliedRate": 1332,
           "speed": "—",
           "promotions": "",
           "note": "데이터 미확인",
@@ -266,45 +209,102 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1333,
-              "receivedAmount": 221.31,
+              "appliedRate": 1332,
+              "receivedAmount": 221.47,
               "totalCost": 6500
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1333,
-              "receivedAmount": 746.44,
+              "appliedRate": 1332,
+              "receivedAmount": 747,
               "totalCost": 10000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1333,
-              "receivedAmount": 2246.81,
+              "appliedRate": 1332,
+              "receivedAmount": 2248.5,
               "totalCost": 20000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1333,
-              "receivedAmount": 3747.19,
+              "appliedRate": 1332,
+              "receivedAmount": 3750,
               "totalCost": 30000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1333,
-              "receivedAmount": 7498.12,
+              "appliedRate": 1332,
+              "receivedAmount": 7503.75,
               "totalCost": 55000
             }
           },
           "totalCost": 10000,
-          "foreignAmount": 746.44
+          "foreignAmount": 747
+        },
+        {
+          "id": "sentbe",
+          "name": "SentBe",
+          "kr": "센트비",
+          "supported": true,
+          "fee": 2500,
+          "spread": 0.906,
+          "appliedRate": 1337,
+          "speed": "5분~2일",
+          "promotions": "6월 150만↑ 이벤트, 토스 연계 수수료 면제",
+          "note": "스탠다드 ₩2500 / 익스프레스 ₩5000",
+          "source": "sentbe-api",
+          "tiers": {
+            "300000": {
+              "sendAmount": 300000,
+              "fee": 2500,
+              "spread": 0.906,
+              "appliedRate": 1337,
+              "receivedAmount": 222.51,
+              "totalCost": 5218
+            },
+            "1000000": {
+              "sendAmount": 1000000,
+              "fee": 2500,
+              "spread": 0.906,
+              "appliedRate": 1337,
+              "receivedAmount": 746.07,
+              "totalCost": 11560
+            },
+            "3000000": {
+              "sendAmount": 3000000,
+              "fee": 2500,
+              "spread": 0.906,
+              "appliedRate": 1337,
+              "receivedAmount": 2241.96,
+              "totalCost": 29680
+            },
+            "5000000": {
+              "sendAmount": 5000000,
+              "fee": 2500,
+              "spread": 0.906,
+              "appliedRate": 1337,
+              "receivedAmount": 3737.85,
+              "totalCost": 47800
+            },
+            "10000000": {
+              "sendAmount": 10000000,
+              "fee": 2500,
+              "spread": 0.906,
+              "appliedRate": 1337,
+              "receivedAmount": 7477.56,
+              "totalCost": 93100
+            }
+          },
+          "totalCost": 11560,
+          "foreignAmount": 746.07
         },
         {
           "id": "moin",
@@ -312,9 +312,9 @@
           "kr": "모인",
           "supported": true,
           "fee": 12000,
-          "spread": 0,
-          "appliedRate": 1325,
-          "receivedAmount": 745.12,
+          "spread": 0.075,
+          "appliedRate": 1326,
+          "receivedAmount": 744.48,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -324,9 +324,9 @@
               "fixedFee": 5000,
               "flexibleFee": 2100,
               "feeRate": 0.007,
-              "spread": 0,
-              "appliedRate": 1325,
-              "receivedAmount": 220.9
+              "spread": 0.075,
+              "appliedRate": 1326,
+              "receivedAmount": 220.71
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -334,9 +334,9 @@
               "fixedFee": 5000,
               "flexibleFee": 7000,
               "feeRate": 0.007,
-              "spread": 0,
-              "appliedRate": 1325,
-              "receivedAmount": 745.12
+              "spread": 0.075,
+              "appliedRate": 1326,
+              "receivedAmount": 744.48
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -344,9 +344,9 @@
               "fixedFee": 5000,
               "flexibleFee": 21000,
               "feeRate": 0.007,
-              "spread": 0,
-              "appliedRate": 1325,
-              "receivedAmount": 2242.9
+              "spread": 0.075,
+              "appliedRate": 1326,
+              "receivedAmount": 2240.98
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -354,9 +354,9 @@
               "fixedFee": 5000,
               "flexibleFee": 35000,
               "feeRate": 0.007,
-              "spread": 0,
-              "appliedRate": 1325,
-              "receivedAmount": 3740.69
+              "spread": 0.075,
+              "appliedRate": 1326,
+              "receivedAmount": 3737.49
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -364,15 +364,15 @@
               "fixedFee": 5000,
               "flexibleFee": 70000,
               "feeRate": 0.007,
-              "spread": 0,
-              "appliedRate": 1325,
-              "receivedAmount": 7485.15
+              "spread": 0.075,
+              "appliedRate": 1326,
+              "receivedAmount": 7478.74
             }
           },
           "promotions": "환율우대 100%",
           "note": "수수료율 0.7%",
-          "totalCost": 12000,
-          "foreignAmount": 745.66
+          "totalCost": 12750,
+          "foreignAmount": 745.1
         },
         {
           "id": "toss",
@@ -380,9 +380,9 @@
           "kr": "토스",
           "supported": true,
           "fee": 12000,
-          "spread": 0,
-          "appliedRate": 1325,
-          "receivedAmount": 745.12,
+          "spread": 0.075,
+          "appliedRate": 1326,
+          "receivedAmount": 744.48,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -392,9 +392,9 @@
               "fixedFee": 5000,
               "flexibleFee": 2100,
               "feeRate": 0.007,
-              "spread": 0,
-              "appliedRate": 1325,
-              "receivedAmount": 220.9
+              "spread": 0.075,
+              "appliedRate": 1326,
+              "receivedAmount": 220.71
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -402,9 +402,9 @@
               "fixedFee": 5000,
               "flexibleFee": 7000,
               "feeRate": 0.007,
-              "spread": 0,
-              "appliedRate": 1325,
-              "receivedAmount": 745.12
+              "spread": 0.075,
+              "appliedRate": 1326,
+              "receivedAmount": 744.48
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -412,9 +412,9 @@
               "fixedFee": 5000,
               "flexibleFee": 21000,
               "feeRate": 0.007,
-              "spread": 0,
-              "appliedRate": 1325,
-              "receivedAmount": 2242.9
+              "spread": 0.075,
+              "appliedRate": 1326,
+              "receivedAmount": 2240.98
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -422,9 +422,9 @@
               "fixedFee": 5000,
               "flexibleFee": 35000,
               "feeRate": 0.007,
-              "spread": 0,
-              "appliedRate": 1325,
-              "receivedAmount": 3740.69
+              "spread": 0.075,
+              "appliedRate": 1326,
+              "receivedAmount": 3737.49
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -432,15 +432,15 @@
               "fixedFee": 5000,
               "flexibleFee": 70000,
               "feeRate": 0.007,
-              "spread": 0,
-              "appliedRate": 1325,
-              "receivedAmount": 7485.15
+              "spread": 0.075,
+              "appliedRate": 1326,
+              "receivedAmount": 7478.74
             }
           },
           "promotions": "모인 해외송금 연동",
           "note": "모인 연동, 동일 환율",
-          "totalCost": 12000,
-          "foreignAmount": 745.66
+          "totalCost": 12750,
+          "foreignAmount": 745.1
         },
         {
           "id": "hana",
@@ -448,56 +448,56 @@
           "kr": "하나은행",
           "supported": true,
           "fee": 13000,
-          "spread": 0.973,
-          "appliedRate": 1338,
+          "spread": 0.979,
+          "appliedRate": 1341,
           "speed": "1~3일",
           "promotions": "인터넷뱅킹 환율우대 50%",
-          "note": "매매기준율 ₩1,325.4, 전신료 포함",
+          "note": "매매기준율 ₩1,327.5, 전신료 포함",
           "source": "hana-api",
           "tiers": {
             "300000": {
               "sendAmount": 300000,
               "fee": 13000,
-              "spread": 0.973,
-              "appliedRate": 1338,
-              "receivedAmount": 214.5,
-              "totalCost": 15919
+              "spread": 0.979,
+              "appliedRate": 1341,
+              "receivedAmount": 214.02,
+              "totalCost": 15937
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 13000,
-              "spread": 0.973,
-              "appliedRate": 1338,
-              "receivedAmount": 737.67,
-              "totalCost": 22730
+              "spread": 0.979,
+              "appliedRate": 1341,
+              "receivedAmount": 736.02,
+              "totalCost": 22790
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 13000,
-              "spread": 0.973,
-              "appliedRate": 1338,
-              "receivedAmount": 2232.44,
-              "totalCost": 42190
+              "spread": 0.979,
+              "appliedRate": 1341,
+              "receivedAmount": 2227.44,
+              "totalCost": 42370
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 13000,
-              "spread": 0.973,
-              "appliedRate": 1338,
-              "receivedAmount": 3727.2,
-              "totalCost": 61650
+              "spread": 0.979,
+              "appliedRate": 1341,
+              "receivedAmount": 3718.87,
+              "totalCost": 61950
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 13000,
-              "spread": 0.973,
-              "appliedRate": 1338,
-              "receivedAmount": 7464.13,
-              "totalCost": 110300
+              "spread": 0.979,
+              "appliedRate": 1341,
+              "receivedAmount": 7447.43,
+              "totalCost": 110900
             }
           },
-          "totalCost": 22730,
-          "foreignAmount": 737.67
+          "totalCost": 22790,
+          "foreignAmount": 736.02
         },
         {
           "id": "shinhan",
@@ -506,7 +506,7 @@
           "supported": true,
           "fee": 18000,
           "spread": 1.75,
-          "appliedRate": 1349,
+          "appliedRate": 1348,
           "speed": "1~3일",
           "promotions": "인터넷뱅킹 수수료 50% 할인",
           "note": "전신료+송금수수료 포함",
@@ -516,51 +516,51 @@
               "sendAmount": 300000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1349,
-              "receivedAmount": 209.04,
+              "appliedRate": 1348,
+              "receivedAmount": 209.2,
               "totalCost": 23250
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1349,
-              "receivedAmount": 727.95,
+              "appliedRate": 1348,
+              "receivedAmount": 728.49,
               "totalCost": 35500
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1349,
-              "receivedAmount": 2210.53,
+              "appliedRate": 1348,
+              "receivedAmount": 2212.17,
               "totalCost": 70500
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1349,
-              "receivedAmount": 3693.11,
+              "appliedRate": 1348,
+              "receivedAmount": 3695.85,
               "totalCost": 105500
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1349,
-              "receivedAmount": 7399.56,
+              "appliedRate": 1348,
+              "receivedAmount": 7405.04,
               "totalCost": 193000
             }
           },
           "totalCost": 35500,
-          "foreignAmount": 727.95
+          "foreignAmount": 728.49
         }
       ]
     },
     "JPY": {
-      "midRate": 821,
-      "fetchedAt": "2026-12-11T12:43:32.642Z",
+      "midRate": 822,
+      "fetchedAt": "2026-12-12T12:54:28.596Z",
       "services": [
         {
           "id": "wise",
@@ -569,7 +569,7 @@
           "supported": true,
           "fee": 5000,
           "spread": 0.5,
-          "appliedRate": 825,
+          "appliedRate": 826,
           "speed": "—",
           "promotions": "",
           "note": "데이터 미확인",
@@ -579,45 +579,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 825,
-              "receivedAmount": 35757.58,
+              "appliedRate": 826,
+              "receivedAmount": 35714.29,
               "totalCost": 6500
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 825,
-              "receivedAmount": 120606.06,
+              "appliedRate": 826,
+              "receivedAmount": 120460.05,
               "totalCost": 10000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 825,
-              "receivedAmount": 363030.3,
+              "appliedRate": 826,
+              "receivedAmount": 362590.8,
               "totalCost": 20000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 825,
-              "receivedAmount": 605454.55,
+              "appliedRate": 826,
+              "receivedAmount": 604721.55,
               "totalCost": 30000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 825,
-              "receivedAmount": 1211515.15,
+              "appliedRate": 826,
+              "receivedAmount": 1210048.43,
               "totalCost": 55000
             }
           },
           "totalCost": 10000,
-          "foreignAmount": 120606.06
+          "foreignAmount": 120460.05
         },
         {
           "id": "paypal",
@@ -626,7 +626,7 @@
           "supported": true,
           "fee": 5000,
           "spread": 0.5,
-          "appliedRate": 825,
+          "appliedRate": 826,
           "speed": "—",
           "promotions": "",
           "note": "데이터 미확인",
@@ -636,45 +636,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 825,
-              "receivedAmount": 35757.58,
+              "appliedRate": 826,
+              "receivedAmount": 35714.29,
               "totalCost": 6500
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 825,
-              "receivedAmount": 120606.06,
+              "appliedRate": 826,
+              "receivedAmount": 120460.05,
               "totalCost": 10000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 825,
-              "receivedAmount": 363030.3,
+              "appliedRate": 826,
+              "receivedAmount": 362590.8,
               "totalCost": 20000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 825,
-              "receivedAmount": 605454.55,
+              "appliedRate": 826,
+              "receivedAmount": 604721.55,
               "totalCost": 30000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 825,
-              "receivedAmount": 1211515.15,
+              "appliedRate": 826,
+              "receivedAmount": 1210048.43,
               "totalCost": 55000
             }
           },
           "totalCost": 10000,
-          "foreignAmount": 120606.06
+          "foreignAmount": 120460.05
         },
         {
           "id": "wirebarley",
@@ -683,7 +683,7 @@
           "supported": true,
           "fee": 0,
           "spread": 1.36,
-          "appliedRate": 832,
+          "appliedRate": 833,
           "speed": "1~3일",
           "promotions": "",
           "note": "100엔 기준",
@@ -693,45 +693,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 1.36,
-              "appliedRate": 832,
-              "receivedAmount": 35456.73,
+              "appliedRate": 833,
+              "receivedAmount": 35414.17,
               "totalCost": 9080
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 0,
               "spread": 1.36,
-              "appliedRate": 832,
-              "receivedAmount": 120192.31,
+              "appliedRate": 833,
+              "receivedAmount": 120048.02,
               "totalCost": 13600
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 0,
               "spread": 1.36,
-              "appliedRate": 832,
-              "receivedAmount": 360576.92,
+              "appliedRate": 833,
+              "receivedAmount": 360144.06,
               "totalCost": 40800
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 0,
               "spread": 1.36,
-              "appliedRate": 832,
-              "receivedAmount": 600961.54,
+              "appliedRate": 833,
+              "receivedAmount": 600240.1,
               "totalCost": 68000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 0,
               "spread": 1.36,
-              "appliedRate": 832,
-              "receivedAmount": 1201923.08,
+              "appliedRate": 833,
+              "receivedAmount": 1200480.19,
               "totalCost": 136000
             }
           },
           "totalCost": 13600,
-          "foreignAmount": 120192.31
+          "foreignAmount": 120048.02
         },
         {
           "id": "sentbe",
@@ -739,7 +739,7 @@
           "kr": "센트비",
           "supported": true,
           "fee": 2500,
-          "spread": 1.462,
+          "spread": 1.338,
           "appliedRate": 833,
           "speed": "5분~2일",
           "promotions": "",
@@ -749,45 +749,45 @@
             "300000": {
               "sendAmount": 300000,
               "fee": 2500,
-              "spread": 1.462,
+              "spread": 1.338,
               "appliedRate": 833,
               "receivedAmount": 35714.29,
-              "totalCost": 6886
+              "totalCost": 6514
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 2500,
-              "spread": 1.462,
+              "spread": 1.338,
               "appliedRate": 833,
               "receivedAmount": 119747.9,
-              "totalCost": 17120
+              "totalCost": 15880
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 2500,
-              "spread": 1.462,
+              "spread": 1.338,
               "appliedRate": 833,
               "receivedAmount": 359843.94,
-              "totalCost": 46360
+              "totalCost": 42640
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 2500,
-              "spread": 1.462,
+              "spread": 1.338,
               "appliedRate": 833,
               "receivedAmount": 599939.98,
-              "totalCost": 75600
+              "totalCost": 69400
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 2500,
-              "spread": 1.462,
+              "spread": 1.338,
               "appliedRate": 833,
               "receivedAmount": 1200180.07,
-              "totalCost": 148700
+              "totalCost": 136300
             }
           },
-          "totalCost": 17120,
+          "totalCost": 15880,
           "foreignAmount": 119747.9
         },
         {
@@ -796,9 +796,9 @@
           "kr": "모인",
           "supported": true,
           "fee": 16600,
-          "spread": 0.122,
+          "spread": 0,
           "appliedRate": 822,
-          "receivedAmount": 119599,
+          "receivedAmount": 119642,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -808,9 +808,9 @@
               "fixedFee": 5000,
               "flexibleFee": 3480,
               "feeRate": 0.0116,
-              "spread": 0.122,
+              "spread": 0,
               "appliedRate": 822,
-              "receivedAmount": 35454
+              "receivedAmount": 35467
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -818,9 +818,9 @@
               "fixedFee": 5000,
               "flexibleFee": 11600,
               "feeRate": 0.0116,
-              "spread": 0.122,
+              "spread": 0,
               "appliedRate": 822,
-              "receivedAmount": 119599
+              "receivedAmount": 119642
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -828,9 +828,9 @@
               "fixedFee": 5000,
               "flexibleFee": 34800,
               "feeRate": 0.0116,
-              "spread": 0.122,
+              "spread": 0,
               "appliedRate": 822,
-              "receivedAmount": 360013
+              "receivedAmount": 360142
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -838,9 +838,9 @@
               "fixedFee": 5000,
               "flexibleFee": 58000,
               "feeRate": 0.0116,
-              "spread": 0.122,
+              "spread": 0,
               "appliedRate": 822,
-              "receivedAmount": 600428
+              "receivedAmount": 600641
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -848,14 +848,14 @@
               "fixedFee": 5000,
               "flexibleFee": 116000,
               "feeRate": 0.0116,
-              "spread": 0.122,
+              "spread": 0,
               "appliedRate": 822,
-              "receivedAmount": 1201464
+              "receivedAmount": 1201891
             }
           },
           "promotions": "환율우대 100%",
           "note": "수수료율 1.2%",
-          "totalCost": 17820,
+          "totalCost": 16600,
           "foreignAmount": 119635.04
         },
         {
@@ -864,9 +864,9 @@
           "kr": "토스",
           "supported": true,
           "fee": 16600,
-          "spread": 0.122,
+          "spread": 0,
           "appliedRate": 822,
-          "receivedAmount": 119599,
+          "receivedAmount": 119642,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -876,9 +876,9 @@
               "fixedFee": 5000,
               "flexibleFee": 3480,
               "feeRate": 0.0116,
-              "spread": 0.122,
+              "spread": 0,
               "appliedRate": 822,
-              "receivedAmount": 35454
+              "receivedAmount": 35467
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -886,9 +886,9 @@
               "fixedFee": 5000,
               "flexibleFee": 11600,
               "feeRate": 0.0116,
-              "spread": 0.122,
+              "spread": 0,
               "appliedRate": 822,
-              "receivedAmount": 119599
+              "receivedAmount": 119642
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -896,9 +896,9 @@
               "fixedFee": 5000,
               "flexibleFee": 34800,
               "feeRate": 0.0116,
-              "spread": 0.122,
+              "spread": 0,
               "appliedRate": 822,
-              "receivedAmount": 360013
+              "receivedAmount": 360142
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -906,9 +906,9 @@
               "fixedFee": 5000,
               "flexibleFee": 58000,
               "feeRate": 0.0116,
-              "spread": 0.122,
+              "spread": 0,
               "appliedRate": 822,
-              "receivedAmount": 600428
+              "receivedAmount": 600641
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -916,14 +916,14 @@
               "fixedFee": 5000,
               "flexibleFee": 116000,
               "feeRate": 0.0116,
-              "spread": 0.122,
+              "spread": 0,
               "appliedRate": 822,
-              "receivedAmount": 1201464
+              "receivedAmount": 1201891
             }
           },
           "promotions": "",
           "note": "모인 연동, 동일 환율",
-          "totalCost": 17820,
+          "totalCost": 16600,
           "foreignAmount": 119635.04
         },
         {
@@ -932,56 +932,56 @@
           "kr": "하나은행",
           "supported": true,
           "fee": 13000,
-          "spread": 0.979,
-          "appliedRate": 830,
+          "spread": 0.98,
+          "appliedRate": 831,
           "speed": "1~3일",
           "promotions": "인터넷뱅킹 환율우대 50%",
-          "note": "매매기준율 ₩822.36, 전신료 포함",
+          "note": "매매기준율 ₩822.57, 전신료 포함",
           "source": "hana-api",
           "tiers": {
             "300000": {
               "sendAmount": 300000,
               "fee": 13000,
-              "spread": 0.979,
-              "appliedRate": 830,
-              "receivedAmount": 34578.31,
-              "totalCost": 15937
+              "spread": 0.98,
+              "appliedRate": 831,
+              "receivedAmount": 34536.7,
+              "totalCost": 15940
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 13000,
-              "spread": 0.979,
-              "appliedRate": 830,
-              "receivedAmount": 118915.66,
-              "totalCost": 22790
+              "spread": 0.98,
+              "appliedRate": 831,
+              "receivedAmount": 118772.56,
+              "totalCost": 22800
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 13000,
-              "spread": 0.979,
-              "appliedRate": 830,
-              "receivedAmount": 359879.52,
-              "totalCost": 42370
+              "spread": 0.98,
+              "appliedRate": 831,
+              "receivedAmount": 359446.45,
+              "totalCost": 42400
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 13000,
-              "spread": 0.979,
-              "appliedRate": 830,
-              "receivedAmount": 600843.37,
-              "totalCost": 61950
+              "spread": 0.98,
+              "appliedRate": 831,
+              "receivedAmount": 600120.34,
+              "totalCost": 62000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 13000,
-              "spread": 0.979,
-              "appliedRate": 830,
-              "receivedAmount": 1203253.01,
-              "totalCost": 110900
+              "spread": 0.98,
+              "appliedRate": 831,
+              "receivedAmount": 1201805.05,
+              "totalCost": 111000
             }
           },
-          "totalCost": 22790,
-          "foreignAmount": 118915.66
+          "totalCost": 22800,
+          "foreignAmount": 118772.56
         },
         {
           "id": "shinhan",
@@ -990,7 +990,7 @@
           "supported": true,
           "fee": 18000,
           "spread": 1.6,
-          "appliedRate": 834,
+          "appliedRate": 835,
           "speed": "1~3일",
           "promotions": "",
           "note": "100엔 기준, 전신료+수수료 포함",
@@ -1000,51 +1000,51 @@
               "sendAmount": 300000,
               "fee": 18000,
               "spread": 1.6,
-              "appliedRate": 834,
-              "receivedAmount": 33812.95,
+              "appliedRate": 835,
+              "receivedAmount": 33772.46,
               "totalCost": 22800
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 18000,
               "spread": 1.6,
-              "appliedRate": 834,
-              "receivedAmount": 117745.8,
+              "appliedRate": 835,
+              "receivedAmount": 117604.79,
               "totalCost": 34000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 18000,
               "spread": 1.6,
-              "appliedRate": 834,
-              "receivedAmount": 357553.96,
+              "appliedRate": 835,
+              "receivedAmount": 357125.75,
               "totalCost": 66000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 18000,
               "spread": 1.6,
-              "appliedRate": 834,
-              "receivedAmount": 597362.11,
+              "appliedRate": 835,
+              "receivedAmount": 596646.71,
               "totalCost": 98000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 18000,
               "spread": 1.6,
-              "appliedRate": 834,
-              "receivedAmount": 1196882.49,
+              "appliedRate": 835,
+              "receivedAmount": 1195449.1,
               "totalCost": 178000
             }
           },
           "totalCost": 34000,
-          "foreignAmount": 117745.8
+          "foreignAmount": 117604.79
         }
       ]
     },
     "EUR": {
-      "midRate": 1435,
-      "fetchedAt": "2026-12-11T12:43:32.642Z",
+      "midRate": 1433,
+      "fetchedAt": "2026-12-12T12:54:28.596Z",
       "services": [
         {
           "id": "wirebarley",
@@ -1053,7 +1053,7 @@
           "supported": true,
           "fee": 0,
           "spread": 0.52,
-          "appliedRate": 1442,
+          "appliedRate": 1440,
           "speed": "1~3일",
           "promotions": "",
           "note": "",
@@ -1063,45 +1063,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.52,
-              "appliedRate": 1442,
-              "receivedAmount": 204.58,
+              "appliedRate": 1440,
+              "receivedAmount": 204.86,
               "totalCost": 6560
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 0,
               "spread": 0.52,
-              "appliedRate": 1442,
-              "receivedAmount": 693.48,
+              "appliedRate": 1440,
+              "receivedAmount": 694.44,
               "totalCost": 5200
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 0,
               "spread": 0.52,
-              "appliedRate": 1442,
-              "receivedAmount": 2080.44,
+              "appliedRate": 1440,
+              "receivedAmount": 2083.33,
               "totalCost": 15600
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 0,
               "spread": 0.52,
-              "appliedRate": 1442,
-              "receivedAmount": 3467.41,
+              "appliedRate": 1440,
+              "receivedAmount": 3472.22,
               "totalCost": 26000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 0,
               "spread": 0.52,
-              "appliedRate": 1442,
-              "receivedAmount": 6934.81,
+              "appliedRate": 1440,
+              "receivedAmount": 6944.44,
               "totalCost": 52000
             }
           },
           "totalCost": 5200,
-          "foreignAmount": 693.48
+          "foreignAmount": 694.44
         },
         {
           "id": "wise",
@@ -1110,7 +1110,7 @@
           "supported": true,
           "fee": 5000,
           "spread": 0.5,
-          "appliedRate": 1442,
+          "appliedRate": 1440,
           "speed": "—",
           "promotions": "",
           "note": "데이터 미확인",
@@ -1120,45 +1120,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1442,
-              "receivedAmount": 204.58,
+              "appliedRate": 1440,
+              "receivedAmount": 204.86,
               "totalCost": 6500
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1442,
-              "receivedAmount": 690.01,
+              "appliedRate": 1440,
+              "receivedAmount": 690.97,
               "totalCost": 10000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1442,
-              "receivedAmount": 2076.98,
+              "appliedRate": 1440,
+              "receivedAmount": 2079.86,
               "totalCost": 20000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1442,
-              "receivedAmount": 3463.94,
+              "appliedRate": 1440,
+              "receivedAmount": 3468.75,
               "totalCost": 30000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1442,
-              "receivedAmount": 6931.35,
+              "appliedRate": 1440,
+              "receivedAmount": 6940.97,
               "totalCost": 55000
             }
           },
           "totalCost": 10000,
-          "foreignAmount": 690.01
+          "foreignAmount": 690.97
         },
         {
           "id": "paypal",
@@ -1167,7 +1167,7 @@
           "supported": true,
           "fee": 5000,
           "spread": 0.5,
-          "appliedRate": 1442,
+          "appliedRate": 1440,
           "speed": "—",
           "promotions": "",
           "note": "데이터 미확인",
@@ -1177,45 +1177,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1442,
-              "receivedAmount": 204.58,
+              "appliedRate": 1440,
+              "receivedAmount": 204.86,
               "totalCost": 6500
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1442,
-              "receivedAmount": 690.01,
+              "appliedRate": 1440,
+              "receivedAmount": 690.97,
               "totalCost": 10000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1442,
-              "receivedAmount": 2076.98,
+              "appliedRate": 1440,
+              "receivedAmount": 2079.86,
               "totalCost": 20000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1442,
-              "receivedAmount": 3463.94,
+              "appliedRate": 1440,
+              "receivedAmount": 3468.75,
               "totalCost": 30000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1442,
-              "receivedAmount": 6931.35,
+              "appliedRate": 1440,
+              "receivedAmount": 6940.97,
               "totalCost": 55000
             }
           },
           "totalCost": 10000,
-          "foreignAmount": 690.01
+          "foreignAmount": 690.97
         },
         {
           "id": "moin",
@@ -1224,8 +1224,8 @@
           "supported": true,
           "fee": 12300,
           "spread": 0,
-          "appliedRate": 1434,
-          "receivedAmount": 687.86,
+          "appliedRate": 1430,
+          "receivedAmount": 689.6,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -1236,8 +1236,8 @@
               "flexibleFee": 2190,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1434,
-              "receivedAmount": 203.92
+              "appliedRate": 1430,
+              "receivedAmount": 204.43
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -1246,8 +1246,8 @@
               "flexibleFee": 7300,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1434,
-              "receivedAmount": 687.86
+              "appliedRate": 1430,
+              "receivedAmount": 689.6
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -1256,8 +1256,8 @@
               "flexibleFee": 21900,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1434,
-              "receivedAmount": 2070.54
+              "appliedRate": 1430,
+              "receivedAmount": 2075.77
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -1266,8 +1266,8 @@
               "flexibleFee": 36500,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1434,
-              "receivedAmount": 3453.22
+              "appliedRate": 1430,
+              "receivedAmount": 3461.94
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -1276,14 +1276,14 @@
               "flexibleFee": 73000,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1434,
-              "receivedAmount": 6909.93
+              "appliedRate": 1430,
+              "receivedAmount": 6927.37
             }
           },
           "promotions": "",
           "note": "수수료율 0.7%",
           "totalCost": 12300,
-          "foreignAmount": 688.77
+          "foreignAmount": 690.7
         },
         {
           "id": "toss",
@@ -1292,8 +1292,8 @@
           "supported": true,
           "fee": 12300,
           "spread": 0,
-          "appliedRate": 1434,
-          "receivedAmount": 687.86,
+          "appliedRate": 1430,
+          "receivedAmount": 689.6,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -1304,8 +1304,8 @@
               "flexibleFee": 2190,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1434,
-              "receivedAmount": 203.92
+              "appliedRate": 1430,
+              "receivedAmount": 204.43
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -1314,8 +1314,8 @@
               "flexibleFee": 7300,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1434,
-              "receivedAmount": 687.86
+              "appliedRate": 1430,
+              "receivedAmount": 689.6
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -1324,8 +1324,8 @@
               "flexibleFee": 21900,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1434,
-              "receivedAmount": 2070.54
+              "appliedRate": 1430,
+              "receivedAmount": 2075.77
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -1334,8 +1334,8 @@
               "flexibleFee": 36500,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1434,
-              "receivedAmount": 3453.22
+              "appliedRate": 1430,
+              "receivedAmount": 3461.94
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -1344,14 +1344,14 @@
               "flexibleFee": 73000,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1434,
-              "receivedAmount": 6909.93
+              "appliedRate": 1430,
+              "receivedAmount": 6927.37
             }
           },
           "promotions": "",
           "note": "모인 연동, 동일 환율",
           "totalCost": 12300,
-          "foreignAmount": 688.77
+          "foreignAmount": 690.7
         },
         {
           "id": "sentbe",
@@ -1359,8 +1359,8 @@
           "kr": "센트비",
           "supported": true,
           "fee": 2500,
-          "spread": 1.882,
-          "appliedRate": 1462,
+          "spread": 1.884,
+          "appliedRate": 1460,
           "speed": "5분~2일",
           "promotions": "",
           "note": "스탠다드 ₩2500 / 익스프레스 ₩5000",
@@ -1369,46 +1369,46 @@
             "300000": {
               "sendAmount": 300000,
               "fee": 2500,
-              "spread": 1.882,
-              "appliedRate": 1462,
-              "receivedAmount": 203.49,
-              "totalCost": 8146
+              "spread": 1.884,
+              "appliedRate": 1460,
+              "receivedAmount": 203.77,
+              "totalCost": 8152
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 2500,
-              "spread": 1.882,
-              "appliedRate": 1462,
-              "receivedAmount": 682.28,
-              "totalCost": 21320
+              "spread": 1.884,
+              "appliedRate": 1460,
+              "receivedAmount": 683.22,
+              "totalCost": 21340
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 2500,
-              "spread": 1.882,
-              "appliedRate": 1462,
-              "receivedAmount": 2050.27,
-              "totalCost": 58960
+              "spread": 1.884,
+              "appliedRate": 1460,
+              "receivedAmount": 2053.08,
+              "totalCost": 59020
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 2500,
-              "spread": 1.882,
-              "appliedRate": 1462,
-              "receivedAmount": 3418.26,
-              "totalCost": 96600
+              "spread": 1.884,
+              "appliedRate": 1460,
+              "receivedAmount": 3422.95,
+              "totalCost": 96700
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 2500,
-              "spread": 1.882,
-              "appliedRate": 1462,
-              "receivedAmount": 6838.24,
-              "totalCost": 190700
+              "spread": 1.884,
+              "appliedRate": 1460,
+              "receivedAmount": 6847.6,
+              "totalCost": 190900
             }
           },
-          "totalCost": 21320,
-          "foreignAmount": 682.28
+          "totalCost": 21340,
+          "foreignAmount": 683.22
         },
         {
           "id": "hana",
@@ -1417,55 +1417,55 @@
           "supported": true,
           "fee": 13000,
           "spread": 1,
-          "appliedRate": 1449,
+          "appliedRate": 1446,
           "speed": "1~3일",
           "promotions": "인터넷뱅킹 환율우대 50%",
-          "note": "매매기준율 ₩1,434.22, 전신료 포함",
+          "note": "매매기준율 ₩1,431.51, 전신료 포함",
           "source": "hana-api",
           "tiers": {
             "300000": {
               "sendAmount": 300000,
               "fee": 13000,
               "spread": 1,
-              "appliedRate": 1449,
-              "receivedAmount": 198.07,
+              "appliedRate": 1446,
+              "receivedAmount": 198.48,
               "totalCost": 16000
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 13000,
               "spread": 1,
-              "appliedRate": 1449,
-              "receivedAmount": 681.16,
+              "appliedRate": 1446,
+              "receivedAmount": 682.57,
               "totalCost": 23000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 13000,
               "spread": 1,
-              "appliedRate": 1449,
-              "receivedAmount": 2061.42,
+              "appliedRate": 1446,
+              "receivedAmount": 2065.7,
               "totalCost": 43000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 13000,
               "spread": 1,
-              "appliedRate": 1449,
-              "receivedAmount": 3441.68,
+              "appliedRate": 1446,
+              "receivedAmount": 3448.82,
               "totalCost": 63000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 13000,
               "spread": 1,
-              "appliedRate": 1449,
-              "receivedAmount": 6892.34,
+              "appliedRate": 1446,
+              "receivedAmount": 6906.64,
               "totalCost": 113000
             }
           },
           "totalCost": 23000,
-          "foreignAmount": 681.16
+          "foreignAmount": 682.57
         },
         {
           "id": "shinhan",
@@ -1474,7 +1474,7 @@
           "supported": true,
           "fee": 18000,
           "spread": 1.75,
-          "appliedRate": 1460,
+          "appliedRate": 1458,
           "speed": "1~3일",
           "promotions": "",
           "note": "",
@@ -1484,51 +1484,51 @@
               "sendAmount": 300000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1460,
-              "receivedAmount": 193.15,
+              "appliedRate": 1458,
+              "receivedAmount": 193.42,
               "totalCost": 23250
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1460,
-              "receivedAmount": 672.6,
+              "appliedRate": 1458,
+              "receivedAmount": 673.53,
               "totalCost": 35500
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1460,
-              "receivedAmount": 2042.47,
+              "appliedRate": 1458,
+              "receivedAmount": 2045.27,
               "totalCost": 70500
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1460,
-              "receivedAmount": 3412.33,
+              "appliedRate": 1458,
+              "receivedAmount": 3417.01,
               "totalCost": 105500
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1460,
-              "receivedAmount": 6836.99,
+              "appliedRate": 1458,
+              "receivedAmount": 6846.36,
               "totalCost": 193000
             }
           },
           "totalCost": 35500,
-          "foreignAmount": 672.6
+          "foreignAmount": 673.53
         }
       ]
     },
     "GBP": {
-      "midRate": 1721,
-      "fetchedAt": "2026-12-11T12:43:32.642Z",
+      "midRate": 1715,
+      "fetchedAt": "2026-12-12T12:54:28.596Z",
       "services": [
         {
           "id": "wirebarley",
@@ -1537,7 +1537,7 @@
           "supported": true,
           "fee": 0,
           "spread": 0.61,
-          "appliedRate": 1731,
+          "appliedRate": 1725,
           "speed": "1~3일",
           "promotions": "",
           "note": "",
@@ -1547,45 +1547,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.61,
-              "appliedRate": 1731,
-              "receivedAmount": 170.42,
+              "appliedRate": 1725,
+              "receivedAmount": 171.01,
               "totalCost": 6830
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 0,
               "spread": 0.61,
-              "appliedRate": 1731,
-              "receivedAmount": 577.7,
+              "appliedRate": 1725,
+              "receivedAmount": 579.71,
               "totalCost": 6100
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 0,
               "spread": 0.61,
-              "appliedRate": 1731,
-              "receivedAmount": 1733.1,
+              "appliedRate": 1725,
+              "receivedAmount": 1739.13,
               "totalCost": 18300
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 0,
               "spread": 0.61,
-              "appliedRate": 1731,
-              "receivedAmount": 2888.5,
+              "appliedRate": 1725,
+              "receivedAmount": 2898.55,
               "totalCost": 30500
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 0,
               "spread": 0.61,
-              "appliedRate": 1731,
-              "receivedAmount": 5777.01,
+              "appliedRate": 1725,
+              "receivedAmount": 5797.1,
               "totalCost": 61000
             }
           },
           "totalCost": 6100,
-          "foreignAmount": 577.7
+          "foreignAmount": 579.71
         },
         {
           "id": "wise",
@@ -1594,7 +1594,7 @@
           "supported": true,
           "fee": 5000,
           "spread": 0.5,
-          "appliedRate": 1730,
+          "appliedRate": 1724,
           "speed": "—",
           "promotions": "",
           "note": "데이터 미확인",
@@ -1604,45 +1604,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1730,
-              "receivedAmount": 170.52,
+              "appliedRate": 1724,
+              "receivedAmount": 171.11,
               "totalCost": 6500
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1730,
-              "receivedAmount": 575.14,
+              "appliedRate": 1724,
+              "receivedAmount": 577.15,
               "totalCost": 10000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1730,
-              "receivedAmount": 1731.21,
+              "appliedRate": 1724,
+              "receivedAmount": 1737.24,
               "totalCost": 20000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1730,
-              "receivedAmount": 2887.28,
+              "appliedRate": 1724,
+              "receivedAmount": 2897.33,
               "totalCost": 30000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1730,
-              "receivedAmount": 5777.46,
+              "appliedRate": 1724,
+              "receivedAmount": 5797.56,
               "totalCost": 55000
             }
           },
           "totalCost": 10000,
-          "foreignAmount": 575.14
+          "foreignAmount": 577.15
         },
         {
           "id": "paypal",
@@ -1651,7 +1651,7 @@
           "supported": true,
           "fee": 5000,
           "spread": 0.5,
-          "appliedRate": 1730,
+          "appliedRate": 1724,
           "speed": "—",
           "promotions": "",
           "note": "데이터 미확인",
@@ -1661,102 +1661,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1730,
-              "receivedAmount": 170.52,
+              "appliedRate": 1724,
+              "receivedAmount": 171.11,
               "totalCost": 6500
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1730,
-              "receivedAmount": 575.14,
+              "appliedRate": 1724,
+              "receivedAmount": 577.15,
               "totalCost": 10000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1730,
-              "receivedAmount": 1731.21,
+              "appliedRate": 1724,
+              "receivedAmount": 1737.24,
               "totalCost": 20000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1730,
-              "receivedAmount": 2887.28,
+              "appliedRate": 1724,
+              "receivedAmount": 2897.33,
               "totalCost": 30000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 1730,
-              "receivedAmount": 5777.46,
+              "appliedRate": 1724,
+              "receivedAmount": 5797.56,
               "totalCost": 55000
             }
           },
           "totalCost": 10000,
-          "foreignAmount": 575.14
-        },
-        {
-          "id": "sentbe",
-          "name": "SentBe",
-          "kr": "센트비",
-          "supported": true,
-          "fee": 2500,
-          "spread": 0.755,
-          "appliedRate": 1734,
-          "speed": "5분~2일",
-          "promotions": "",
-          "note": "스탠다드 ₩2500 / 익스프레스 ₩5000",
-          "source": "sentbe-api",
-          "tiers": {
-            "300000": {
-              "sendAmount": 300000,
-              "fee": 2500,
-              "spread": 0.755,
-              "appliedRate": 1734,
-              "receivedAmount": 171.57,
-              "totalCost": 4765
-            },
-            "1000000": {
-              "sendAmount": 1000000,
-              "fee": 2500,
-              "spread": 0.755,
-              "appliedRate": 1734,
-              "receivedAmount": 575.26,
-              "totalCost": 10050
-            },
-            "3000000": {
-              "sendAmount": 3000000,
-              "fee": 2500,
-              "spread": 0.755,
-              "appliedRate": 1734,
-              "receivedAmount": 1728.66,
-              "totalCost": 25150
-            },
-            "5000000": {
-              "sendAmount": 5000000,
-              "fee": 2500,
-              "spread": 0.755,
-              "appliedRate": 1734,
-              "receivedAmount": 2882.06,
-              "totalCost": 40250
-            },
-            "10000000": {
-              "sendAmount": 10000000,
-              "fee": 2500,
-              "spread": 0.755,
-              "appliedRate": 1734,
-              "receivedAmount": 5765.57,
-              "totalCost": 78000
-            }
-          },
-          "totalCost": 10050,
-          "foreignAmount": 575.26
+          "foreignAmount": 577.15
         },
         {
           "id": "moin",
@@ -1765,8 +1708,8 @@
           "supported": true,
           "fee": 12200,
           "spread": 0,
-          "appliedRate": 1717,
-          "receivedAmount": 574.99,
+          "appliedRate": 1714,
+          "receivedAmount": 575.94,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -1777,8 +1720,8 @@
               "flexibleFee": 2190,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1717,
-              "receivedAmount": 170.5
+              "appliedRate": 1714,
+              "receivedAmount": 170.78
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -1787,8 +1730,8 @@
               "flexibleFee": 7300,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1717,
-              "receivedAmount": 574.99
+              "appliedRate": 1714,
+              "receivedAmount": 575.94
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -1797,8 +1740,8 @@
               "flexibleFee": 21900,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1717,
-              "receivedAmount": 1730.67
+              "appliedRate": 1714,
+              "receivedAmount": 1733.55
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -1807,8 +1750,8 @@
               "flexibleFee": 36500,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1717,
-              "receivedAmount": 2886.35
+              "appliedRate": 1714,
+              "receivedAmount": 2891.15
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -1817,14 +1760,14 @@
               "flexibleFee": 73000,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1717,
-              "receivedAmount": 5775.55
+              "appliedRate": 1714,
+              "receivedAmount": 5785.16
             }
           },
           "promotions": "",
           "note": "수수료율 0.7%",
           "totalCost": 12200,
-          "foreignAmount": 575.31
+          "foreignAmount": 576.31
         },
         {
           "id": "toss",
@@ -1833,8 +1776,8 @@
           "supported": true,
           "fee": 12200,
           "spread": 0,
-          "appliedRate": 1717,
-          "receivedAmount": 574.99,
+          "appliedRate": 1714,
+          "receivedAmount": 575.94,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -1845,8 +1788,8 @@
               "flexibleFee": 2190,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1717,
-              "receivedAmount": 170.5
+              "appliedRate": 1714,
+              "receivedAmount": 170.78
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -1855,8 +1798,8 @@
               "flexibleFee": 7300,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1717,
-              "receivedAmount": 574.99
+              "appliedRate": 1714,
+              "receivedAmount": 575.94
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -1865,8 +1808,8 @@
               "flexibleFee": 21900,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1717,
-              "receivedAmount": 1730.67
+              "appliedRate": 1714,
+              "receivedAmount": 1733.55
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -1875,8 +1818,8 @@
               "flexibleFee": 36500,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1717,
-              "receivedAmount": 2886.35
+              "appliedRate": 1714,
+              "receivedAmount": 2891.15
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -1885,14 +1828,71 @@
               "flexibleFee": 73000,
               "feeRate": 0.0073,
               "spread": 0,
-              "appliedRate": 1717,
-              "receivedAmount": 5775.55
+              "appliedRate": 1714,
+              "receivedAmount": 5785.16
             }
           },
           "promotions": "",
           "note": "모인 연동, 동일 환율",
           "totalCost": 12200,
-          "foreignAmount": 575.31
+          "foreignAmount": 576.31
+        },
+        {
+          "id": "sentbe",
+          "name": "SentBe",
+          "kr": "센트비",
+          "supported": true,
+          "fee": 2500,
+          "spread": 1.05,
+          "appliedRate": 1733,
+          "speed": "5분~2일",
+          "promotions": "",
+          "note": "스탠다드 ₩2500 / 익스프레스 ₩5000",
+          "source": "sentbe-api",
+          "tiers": {
+            "300000": {
+              "sendAmount": 300000,
+              "fee": 2500,
+              "spread": 1.05,
+              "appliedRate": 1733,
+              "receivedAmount": 171.67,
+              "totalCost": 5650
+            },
+            "1000000": {
+              "sendAmount": 1000000,
+              "fee": 2500,
+              "spread": 1.05,
+              "appliedRate": 1733,
+              "receivedAmount": 575.59,
+              "totalCost": 13000
+            },
+            "3000000": {
+              "sendAmount": 3000000,
+              "fee": 2500,
+              "spread": 1.05,
+              "appliedRate": 1733,
+              "receivedAmount": 1729.66,
+              "totalCost": 34000
+            },
+            "5000000": {
+              "sendAmount": 5000000,
+              "fee": 2500,
+              "spread": 1.05,
+              "appliedRate": 1733,
+              "receivedAmount": 2883.73,
+              "totalCost": 55000
+            },
+            "10000000": {
+              "sendAmount": 10000000,
+              "fee": 2500,
+              "spread": 1.05,
+              "appliedRate": 1733,
+              "receivedAmount": 5768.9,
+              "totalCost": 107500
+            }
+          },
+          "totalCost": 13000,
+          "foreignAmount": 575.59
         },
         {
           "id": "hana",
@@ -1901,55 +1901,55 @@
           "supported": true,
           "fee": 13000,
           "spread": 1,
-          "appliedRate": 1734,
+          "appliedRate": 1733,
           "speed": "1~3일",
           "promotions": "인터넷뱅킹 환율우대 50%",
-          "note": "매매기준율 ₩1,717.12, 전신료 포함",
+          "note": "매매기준율 ₩1,715.46, 전신료 포함",
           "source": "hana-api",
           "tiers": {
             "300000": {
               "sendAmount": 300000,
               "fee": 13000,
               "spread": 1,
-              "appliedRate": 1734,
-              "receivedAmount": 165.51,
+              "appliedRate": 1733,
+              "receivedAmount": 165.61,
               "totalCost": 16000
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 13000,
               "spread": 1,
-              "appliedRate": 1734,
-              "receivedAmount": 569.2,
+              "appliedRate": 1733,
+              "receivedAmount": 569.53,
               "totalCost": 23000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 13000,
               "spread": 1,
-              "appliedRate": 1734,
-              "receivedAmount": 1722.61,
+              "appliedRate": 1733,
+              "receivedAmount": 1723.6,
               "totalCost": 43000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 13000,
               "spread": 1,
-              "appliedRate": 1734,
-              "receivedAmount": 2876.01,
+              "appliedRate": 1733,
+              "receivedAmount": 2877.67,
               "totalCost": 63000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 13000,
               "spread": 1,
-              "appliedRate": 1734,
-              "receivedAmount": 5759.52,
+              "appliedRate": 1733,
+              "receivedAmount": 5762.84,
               "totalCost": 113000
             }
           },
           "totalCost": 23000,
-          "foreignAmount": 569.2
+          "foreignAmount": 569.53
         },
         {
           "id": "shinhan",
@@ -1958,7 +1958,7 @@
           "supported": true,
           "fee": 18000,
           "spread": 1.75,
-          "appliedRate": 1751,
+          "appliedRate": 1745,
           "speed": "1~3일",
           "promotions": "",
           "note": "",
@@ -1968,174 +1968,60 @@
               "sendAmount": 300000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1751,
-              "receivedAmount": 161.05,
+              "appliedRate": 1745,
+              "receivedAmount": 161.6,
               "totalCost": 23250
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1751,
-              "receivedAmount": 560.82,
+              "appliedRate": 1745,
+              "receivedAmount": 562.75,
               "totalCost": 35500
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1751,
-              "receivedAmount": 1703.03,
+              "appliedRate": 1745,
+              "receivedAmount": 1708.88,
               "totalCost": 70500
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1751,
-              "receivedAmount": 2845.23,
+              "appliedRate": 1745,
+              "receivedAmount": 2855.01,
               "totalCost": 105500
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 1751,
-              "receivedAmount": 5700.74,
+              "appliedRate": 1745,
+              "receivedAmount": 5720.34,
               "totalCost": 193000
             }
           },
           "totalCost": 35500,
-          "foreignAmount": 560.82
+          "foreignAmount": 562.75
         }
       ]
     },
     "CNY": {
-      "midRate": 197,
-      "fetchedAt": "2026-12-11T12:43:32.642Z",
+      "midRate": 199,
+      "fetchedAt": "2026-12-12T12:54:28.596Z",
       "services": [
-        {
-          "id": "wise",
-          "name": "Wise",
-          "kr": "와이즈",
-          "supported": true,
-          "fee": 5000,
-          "spread": 0.5,
-          "appliedRate": 198,
-          "speed": "—",
-          "promotions": "",
-          "note": "데이터 미확인",
-          "source": "default",
-          "tiers": {
-            "300000": {
-              "sendAmount": 300000,
-              "fee": 5000,
-              "spread": 0.5,
-              "appliedRate": 198,
-              "receivedAmount": 1489.9,
-              "totalCost": 6500
-            },
-            "1000000": {
-              "sendAmount": 1000000,
-              "fee": 5000,
-              "spread": 0.5,
-              "appliedRate": 198,
-              "receivedAmount": 5025.25,
-              "totalCost": 10000
-            },
-            "3000000": {
-              "sendAmount": 3000000,
-              "fee": 5000,
-              "spread": 0.5,
-              "appliedRate": 198,
-              "receivedAmount": 15126.26,
-              "totalCost": 20000
-            },
-            "5000000": {
-              "sendAmount": 5000000,
-              "fee": 5000,
-              "spread": 0.5,
-              "appliedRate": 198,
-              "receivedAmount": 25227.27,
-              "totalCost": 30000
-            },
-            "10000000": {
-              "sendAmount": 10000000,
-              "fee": 5000,
-              "spread": 0.5,
-              "appliedRate": 198,
-              "receivedAmount": 50479.8,
-              "totalCost": 55000
-            }
-          },
-          "totalCost": 10000,
-          "foreignAmount": 5025.25
-        },
-        {
-          "id": "paypal",
-          "name": "PayPal",
-          "kr": "페이팔",
-          "supported": true,
-          "fee": 5000,
-          "spread": 0.5,
-          "appliedRate": 198,
-          "speed": "—",
-          "promotions": "",
-          "note": "데이터 미확인",
-          "source": "default",
-          "tiers": {
-            "300000": {
-              "sendAmount": 300000,
-              "fee": 5000,
-              "spread": 0.5,
-              "appliedRate": 198,
-              "receivedAmount": 1489.9,
-              "totalCost": 6500
-            },
-            "1000000": {
-              "sendAmount": 1000000,
-              "fee": 5000,
-              "spread": 0.5,
-              "appliedRate": 198,
-              "receivedAmount": 5025.25,
-              "totalCost": 10000
-            },
-            "3000000": {
-              "sendAmount": 3000000,
-              "fee": 5000,
-              "spread": 0.5,
-              "appliedRate": 198,
-              "receivedAmount": 15126.26,
-              "totalCost": 20000
-            },
-            "5000000": {
-              "sendAmount": 5000000,
-              "fee": 5000,
-              "spread": 0.5,
-              "appliedRate": 198,
-              "receivedAmount": 25227.27,
-              "totalCost": 30000
-            },
-            "10000000": {
-              "sendAmount": 10000000,
-              "fee": 5000,
-              "spread": 0.5,
-              "appliedRate": 198,
-              "receivedAmount": 50479.8,
-              "totalCost": 55000
-            }
-          },
-          "totalCost": 10000,
-          "foreignAmount": 5025.25
-        },
         {
           "id": "sentbe",
           "name": "SentBe",
           "kr": "센트비",
           "supported": true,
           "fee": 2500,
-          "spread": 2.03,
-          "appliedRate": 201,
+          "spread": 0.503,
+          "appliedRate": 200,
           "speed": "5분~2일",
           "promotions": "",
           "note": "스탠다드 ₩2500 / 익스프레스 ₩5000",
@@ -2144,103 +2030,160 @@
             "300000": {
               "sendAmount": 300000,
               "fee": 2500,
-              "spread": 2.03,
-              "appliedRate": 201,
-              "receivedAmount": 1480.1,
-              "totalCost": 8590
+              "spread": 0.503,
+              "appliedRate": 200,
+              "receivedAmount": 1487.5,
+              "totalCost": 4009
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 2500,
-              "spread": 2.03,
-              "appliedRate": 201,
-              "receivedAmount": 4962.69,
-              "totalCost": 22800
+              "spread": 0.503,
+              "appliedRate": 200,
+              "receivedAmount": 4987.5,
+              "totalCost": 7530
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 2500,
-              "spread": 2.03,
-              "appliedRate": 201,
-              "receivedAmount": 14912.94,
-              "totalCost": 63400
+              "spread": 0.503,
+              "appliedRate": 200,
+              "receivedAmount": 14987.5,
+              "totalCost": 17590
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 2500,
-              "spread": 2.03,
-              "appliedRate": 201,
-              "receivedAmount": 24863.18,
-              "totalCost": 104000
+              "spread": 0.503,
+              "appliedRate": 200,
+              "receivedAmount": 24987.5,
+              "totalCost": 27650
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 2500,
-              "spread": 2.03,
-              "appliedRate": 201,
-              "receivedAmount": 49738.81,
-              "totalCost": 205500
+              "spread": 0.503,
+              "appliedRate": 200,
+              "receivedAmount": 49987.5,
+              "totalCost": 52800
             }
           },
-          "totalCost": 22800,
-          "foreignAmount": 4962.69
+          "totalCost": 7530,
+          "foreignAmount": 4987.5
         },
         {
-          "id": "hana",
-          "name": "하나은행",
-          "kr": "하나은행",
+          "id": "wise",
+          "name": "Wise",
+          "kr": "와이즈",
           "supported": true,
-          "fee": 13000,
-          "spread": 0.998,
+          "fee": 5000,
+          "spread": 0.5,
           "appliedRate": 200,
-          "speed": "1~3일",
-          "promotions": "인터넷뱅킹 환율우대 50%",
-          "note": "매매기준율 ₩198.3, 전신료 포함",
-          "source": "hana-api",
+          "speed": "—",
+          "promotions": "",
+          "note": "데이터 미확인",
+          "source": "default",
           "tiers": {
             "300000": {
               "sendAmount": 300000,
-              "fee": 13000,
-              "spread": 0.998,
+              "fee": 5000,
+              "spread": 0.5,
               "appliedRate": 200,
-              "receivedAmount": 1435,
-              "totalCost": 15994
+              "receivedAmount": 1475,
+              "totalCost": 6500
             },
             "1000000": {
               "sendAmount": 1000000,
-              "fee": 13000,
-              "spread": 0.998,
+              "fee": 5000,
+              "spread": 0.5,
               "appliedRate": 200,
-              "receivedAmount": 4935,
-              "totalCost": 22980
+              "receivedAmount": 4975,
+              "totalCost": 10000
             },
             "3000000": {
               "sendAmount": 3000000,
-              "fee": 13000,
-              "spread": 0.998,
+              "fee": 5000,
+              "spread": 0.5,
               "appliedRate": 200,
-              "receivedAmount": 14935,
-              "totalCost": 42940
+              "receivedAmount": 14975,
+              "totalCost": 20000
             },
             "5000000": {
               "sendAmount": 5000000,
-              "fee": 13000,
-              "spread": 0.998,
+              "fee": 5000,
+              "spread": 0.5,
               "appliedRate": 200,
-              "receivedAmount": 24935,
-              "totalCost": 62900
+              "receivedAmount": 24975,
+              "totalCost": 30000
             },
             "10000000": {
               "sendAmount": 10000000,
-              "fee": 13000,
-              "spread": 0.998,
+              "fee": 5000,
+              "spread": 0.5,
               "appliedRate": 200,
-              "receivedAmount": 49935,
-              "totalCost": 112800
+              "receivedAmount": 49975,
+              "totalCost": 55000
             }
           },
-          "totalCost": 22980,
-          "foreignAmount": 4935
+          "totalCost": 10000,
+          "foreignAmount": 4975
+        },
+        {
+          "id": "paypal",
+          "name": "PayPal",
+          "kr": "페이팔",
+          "supported": true,
+          "fee": 5000,
+          "spread": 0.5,
+          "appliedRate": 200,
+          "speed": "—",
+          "promotions": "",
+          "note": "데이터 미확인",
+          "source": "default",
+          "tiers": {
+            "300000": {
+              "sendAmount": 300000,
+              "fee": 5000,
+              "spread": 0.5,
+              "appliedRate": 200,
+              "receivedAmount": 1475,
+              "totalCost": 6500
+            },
+            "1000000": {
+              "sendAmount": 1000000,
+              "fee": 5000,
+              "spread": 0.5,
+              "appliedRate": 200,
+              "receivedAmount": 4975,
+              "totalCost": 10000
+            },
+            "3000000": {
+              "sendAmount": 3000000,
+              "fee": 5000,
+              "spread": 0.5,
+              "appliedRate": 200,
+              "receivedAmount": 14975,
+              "totalCost": 20000
+            },
+            "5000000": {
+              "sendAmount": 5000000,
+              "fee": 5000,
+              "spread": 0.5,
+              "appliedRate": 200,
+              "receivedAmount": 24975,
+              "totalCost": 30000
+            },
+            "10000000": {
+              "sendAmount": 10000000,
+              "fee": 5000,
+              "spread": 0.5,
+              "appliedRate": 200,
+              "receivedAmount": 49975,
+              "totalCost": 55000
+            }
+          },
+          "totalCost": 10000,
+          "foreignAmount": 4975
         },
         {
           "id": "moin",
@@ -2248,9 +2191,9 @@
           "kr": "모인",
           "supported": true,
           "fee": 19000,
-          "spread": 0.508,
-          "appliedRate": 198,
-          "receivedAmount": 4945,
+          "spread": 0,
+          "appliedRate": 199,
+          "receivedAmount": 4940,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -2260,9 +2203,9 @@
               "fixedFee": 12000,
               "flexibleFee": 2100,
               "feeRate": 0.007,
-              "spread": 0.508,
-              "appliedRate": 198,
-              "receivedAmount": 1441
+              "spread": 0,
+              "appliedRate": 199,
+              "receivedAmount": 1439
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -2270,9 +2213,9 @@
               "fixedFee": 2000,
               "flexibleFee": 17000,
               "feeRate": 0.017,
-              "spread": 0.508,
-              "appliedRate": 198,
-              "receivedAmount": 4945
+              "spread": 0,
+              "appliedRate": 199,
+              "receivedAmount": 4940
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -2280,9 +2223,9 @@
               "fixedFee": 2000,
               "flexibleFee": 51000,
               "feeRate": 0.017,
-              "spread": 0.508,
-              "appliedRate": 198,
-              "receivedAmount": 14857
+              "spread": 0,
+              "appliedRate": 199,
+              "receivedAmount": 14840
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -2290,9 +2233,9 @@
               "fixedFee": 2000,
               "flexibleFee": 85000,
               "feeRate": 0.017,
-              "spread": 0.508,
-              "appliedRate": 198,
-              "receivedAmount": 24768
+              "spread": 0,
+              "appliedRate": 199,
+              "receivedAmount": 24740
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -2300,15 +2243,15 @@
               "fixedFee": 2000,
               "flexibleFee": 170000,
               "feeRate": 0.017,
-              "spread": 0.508,
-              "appliedRate": 198,
-              "receivedAmount": 49547
+              "spread": 0,
+              "appliedRate": 199,
+              "receivedAmount": 49490
             }
           },
           "promotions": "",
           "note": "수수료율 1.7%",
-          "totalCost": 24080,
-          "foreignAmount": 4954.55
+          "totalCost": 19000,
+          "foreignAmount": 4929.65
         },
         {
           "id": "toss",
@@ -2316,9 +2259,9 @@
           "kr": "토스",
           "supported": true,
           "fee": 19000,
-          "spread": 0.508,
-          "appliedRate": 198,
-          "receivedAmount": 4945,
+          "spread": 0,
+          "appliedRate": 199,
+          "receivedAmount": 4940,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -2328,9 +2271,9 @@
               "fixedFee": 12000,
               "flexibleFee": 2100,
               "feeRate": 0.007,
-              "spread": 0.508,
-              "appliedRate": 198,
-              "receivedAmount": 1441
+              "spread": 0,
+              "appliedRate": 199,
+              "receivedAmount": 1439
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -2338,9 +2281,9 @@
               "fixedFee": 2000,
               "flexibleFee": 17000,
               "feeRate": 0.017,
-              "spread": 0.508,
-              "appliedRate": 198,
-              "receivedAmount": 4945
+              "spread": 0,
+              "appliedRate": 199,
+              "receivedAmount": 4940
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -2348,9 +2291,9 @@
               "fixedFee": 2000,
               "flexibleFee": 51000,
               "feeRate": 0.017,
-              "spread": 0.508,
-              "appliedRate": 198,
-              "receivedAmount": 14857
+              "spread": 0,
+              "appliedRate": 199,
+              "receivedAmount": 14840
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -2358,9 +2301,9 @@
               "fixedFee": 2000,
               "flexibleFee": 85000,
               "feeRate": 0.017,
-              "spread": 0.508,
-              "appliedRate": 198,
-              "receivedAmount": 24768
+              "spread": 0,
+              "appliedRate": 199,
+              "receivedAmount": 24740
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -2368,15 +2311,72 @@
               "fixedFee": 2000,
               "flexibleFee": 170000,
               "feeRate": 0.017,
-              "spread": 0.508,
-              "appliedRate": 198,
-              "receivedAmount": 49547
+              "spread": 0,
+              "appliedRate": 199,
+              "receivedAmount": 49490
             }
           },
           "promotions": "",
           "note": "모인 연동, 동일 환율",
-          "totalCost": 24080,
-          "foreignAmount": 4954.55
+          "totalCost": 19000,
+          "foreignAmount": 4929.65
+        },
+        {
+          "id": "hana",
+          "name": "하나은행",
+          "kr": "하나은행",
+          "supported": true,
+          "fee": 13000,
+          "spread": 0.997,
+          "appliedRate": 201,
+          "speed": "1~3일",
+          "promotions": "인터넷뱅킹 환율우대 50%",
+          "note": "매매기준율 ₩198.57, 전신료 포함",
+          "source": "hana-api",
+          "tiers": {
+            "300000": {
+              "sendAmount": 300000,
+              "fee": 13000,
+              "spread": 0.997,
+              "appliedRate": 201,
+              "receivedAmount": 1427.86,
+              "totalCost": 15991
+            },
+            "1000000": {
+              "sendAmount": 1000000,
+              "fee": 13000,
+              "spread": 0.997,
+              "appliedRate": 201,
+              "receivedAmount": 4910.45,
+              "totalCost": 22970
+            },
+            "3000000": {
+              "sendAmount": 3000000,
+              "fee": 13000,
+              "spread": 0.997,
+              "appliedRate": 201,
+              "receivedAmount": 14860.7,
+              "totalCost": 42910
+            },
+            "5000000": {
+              "sendAmount": 5000000,
+              "fee": 13000,
+              "spread": 0.997,
+              "appliedRate": 201,
+              "receivedAmount": 24810.95,
+              "totalCost": 62850
+            },
+            "10000000": {
+              "sendAmount": 10000000,
+              "fee": 13000,
+              "spread": 0.997,
+              "appliedRate": 201,
+              "receivedAmount": 49686.57,
+              "totalCost": 112700
+            }
+          },
+          "totalCost": 22970,
+          "foreignAmount": 4910.45
         },
         {
           "id": "shinhan",
@@ -2385,7 +2385,7 @@
           "supported": true,
           "fee": 18000,
           "spread": 1.8,
-          "appliedRate": 201,
+          "appliedRate": 203,
           "speed": "1~3일",
           "promotions": "",
           "note": "",
@@ -2395,45 +2395,45 @@
               "sendAmount": 300000,
               "fee": 18000,
               "spread": 1.8,
-              "appliedRate": 201,
-              "receivedAmount": 1402.99,
+              "appliedRate": 203,
+              "receivedAmount": 1389.16,
               "totalCost": 23400
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 18000,
               "spread": 1.8,
-              "appliedRate": 201,
-              "receivedAmount": 4885.57,
+              "appliedRate": 203,
+              "receivedAmount": 4837.44,
               "totalCost": 36000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 18000,
               "spread": 1.8,
-              "appliedRate": 201,
-              "receivedAmount": 14835.82,
+              "appliedRate": 203,
+              "receivedAmount": 14689.66,
               "totalCost": 72000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 18000,
               "spread": 1.8,
-              "appliedRate": 201,
-              "receivedAmount": 24786.07,
+              "appliedRate": 203,
+              "receivedAmount": 24541.87,
               "totalCost": 108000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 18000,
               "spread": 1.8,
-              "appliedRate": 201,
-              "receivedAmount": 49661.69,
+              "appliedRate": 203,
+              "receivedAmount": 49172.41,
               "totalCost": 198000
             }
           },
           "totalCost": 36000,
-          "foreignAmount": 4885.57
+          "foreignAmount": 4837.44
         },
         {
           "id": "wirebarley",
@@ -2442,7 +2442,7 @@
           "supported": false,
           "fee": 0,
           "spread": 0,
-          "appliedRate": 197,
+          "appliedRate": 199,
           "speed": "—",
           "promotions": "",
           "note": "CNY 미지원",
@@ -2453,8 +2453,8 @@
       ]
     },
     "AUD": {
-      "midRate": 868,
-      "fetchedAt": "2026-12-11T12:43:32.642Z",
+      "midRate": 865,
+      "fetchedAt": "2026-12-12T12:54:28.596Z",
       "services": [
         {
           "id": "wirebarley",
@@ -2463,7 +2463,7 @@
           "supported": true,
           "fee": 0,
           "spread": 0.65,
-          "appliedRate": 874,
+          "appliedRate": 871,
           "speed": "1~3일",
           "promotions": "",
           "note": "",
@@ -2473,102 +2473,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.65,
-              "appliedRate": 874,
-              "receivedAmount": 337.53,
+              "appliedRate": 871,
+              "receivedAmount": 338.69,
               "totalCost": 6950
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 0,
               "spread": 0.65,
-              "appliedRate": 874,
-              "receivedAmount": 1144.16,
+              "appliedRate": 871,
+              "receivedAmount": 1148.11,
               "totalCost": 6500
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 0,
               "spread": 0.65,
-              "appliedRate": 874,
-              "receivedAmount": 3432.49,
+              "appliedRate": 871,
+              "receivedAmount": 3444.32,
               "totalCost": 19500
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 0,
               "spread": 0.65,
-              "appliedRate": 874,
-              "receivedAmount": 5720.82,
+              "appliedRate": 871,
+              "receivedAmount": 5740.53,
               "totalCost": 32500
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 0,
               "spread": 0.65,
-              "appliedRate": 874,
-              "receivedAmount": 11441.65,
+              "appliedRate": 871,
+              "receivedAmount": 11481.06,
               "totalCost": 65000
             }
           },
           "totalCost": 6500,
-          "foreignAmount": 1144.16
-        },
-        {
-          "id": "sentbe",
-          "name": "SentBe",
-          "kr": "센트비",
-          "supported": true,
-          "fee": 2500,
-          "spread": 0.691,
-          "appliedRate": 874,
-          "speed": "5분~2일",
-          "promotions": "",
-          "note": "스탠다드 ₩2500 / 익스프레스 ₩5000",
-          "source": "sentbe-api",
-          "tiers": {
-            "300000": {
-              "sendAmount": 300000,
-              "fee": 2500,
-              "spread": 0.691,
-              "appliedRate": 874,
-              "receivedAmount": 340.39,
-              "totalCost": 4573
-            },
-            "1000000": {
-              "sendAmount": 1000000,
-              "fee": 2500,
-              "spread": 0.691,
-              "appliedRate": 874,
-              "receivedAmount": 1141.3,
-              "totalCost": 9410
-            },
-            "3000000": {
-              "sendAmount": 3000000,
-              "fee": 2500,
-              "spread": 0.691,
-              "appliedRate": 874,
-              "receivedAmount": 3429.63,
-              "totalCost": 23230
-            },
-            "5000000": {
-              "sendAmount": 5000000,
-              "fee": 2500,
-              "spread": 0.691,
-              "appliedRate": 874,
-              "receivedAmount": 5717.96,
-              "totalCost": 37050
-            },
-            "10000000": {
-              "sendAmount": 10000000,
-              "fee": 2500,
-              "spread": 0.691,
-              "appliedRate": 874,
-              "receivedAmount": 11438.79,
-              "totalCost": 71600
-            }
-          },
-          "totalCost": 9410,
-          "foreignAmount": 1141.3
+          "foreignAmount": 1148.11
         },
         {
           "id": "wise",
@@ -2577,7 +2520,7 @@
           "supported": true,
           "fee": 5000,
           "spread": 0.5,
-          "appliedRate": 872,
+          "appliedRate": 869,
           "speed": "—",
           "promotions": "",
           "note": "데이터 미확인",
@@ -2587,45 +2530,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 872,
-              "receivedAmount": 338.3,
+              "appliedRate": 869,
+              "receivedAmount": 339.47,
               "totalCost": 6500
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 872,
-              "receivedAmount": 1141.06,
+              "appliedRate": 869,
+              "receivedAmount": 1144.99,
               "totalCost": 10000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 872,
-              "receivedAmount": 3434.63,
+              "appliedRate": 869,
+              "receivedAmount": 3446.49,
               "totalCost": 20000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 872,
-              "receivedAmount": 5728.21,
+              "appliedRate": 869,
+              "receivedAmount": 5747.99,
               "totalCost": 30000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 872,
-              "receivedAmount": 11462.16,
+              "appliedRate": 869,
+              "receivedAmount": 11501.73,
               "totalCost": 55000
             }
           },
           "totalCost": 10000,
-          "foreignAmount": 1141.06
+          "foreignAmount": 1144.99
         },
         {
           "id": "paypal",
@@ -2634,7 +2577,7 @@
           "supported": true,
           "fee": 5000,
           "spread": 0.5,
-          "appliedRate": 872,
+          "appliedRate": 869,
           "speed": "—",
           "promotions": "",
           "note": "데이터 미확인",
@@ -2644,45 +2587,45 @@
               "sendAmount": 300000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 872,
-              "receivedAmount": 338.3,
+              "appliedRate": 869,
+              "receivedAmount": 339.47,
               "totalCost": 6500
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 872,
-              "receivedAmount": 1141.06,
+              "appliedRate": 869,
+              "receivedAmount": 1144.99,
               "totalCost": 10000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 872,
-              "receivedAmount": 3434.63,
+              "appliedRate": 869,
+              "receivedAmount": 3446.49,
               "totalCost": 20000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 872,
-              "receivedAmount": 5728.21,
+              "appliedRate": 869,
+              "receivedAmount": 5747.99,
               "totalCost": 30000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 5000,
               "spread": 0.5,
-              "appliedRate": 872,
-              "receivedAmount": 11462.16,
+              "appliedRate": 869,
+              "receivedAmount": 11501.73,
               "totalCost": 55000
             }
           },
           "totalCost": 10000,
-          "foreignAmount": 1141.06
+          "foreignAmount": 1144.99
         },
         {
           "id": "moin",
@@ -2692,7 +2635,7 @@
           "fee": 11900,
           "spread": 0,
           "appliedRate": 865,
-          "receivedAmount": 1140.81,
+          "receivedAmount": 1141.2,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -2704,7 +2647,7 @@
               "feeRate": 0.007,
               "spread": 0,
               "appliedRate": 865,
-              "receivedAmount": 338.28
+              "receivedAmount": 338.4
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -2714,7 +2657,7 @@
               "feeRate": 0.007,
               "spread": 0,
               "appliedRate": 865,
-              "receivedAmount": 1140.81
+              "receivedAmount": 1141.2
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -2724,7 +2667,7 @@
               "feeRate": 0.007,
               "spread": 0,
               "appliedRate": 865,
-              "receivedAmount": 3433.74
+              "receivedAmount": 3434.9
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -2734,7 +2677,7 @@
               "feeRate": 0.007,
               "spread": 0,
               "appliedRate": 865,
-              "receivedAmount": 5726.68
+              "receivedAmount": 5728.61
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -2744,7 +2687,7 @@
               "feeRate": 0.007,
               "spread": 0,
               "appliedRate": 865,
-              "receivedAmount": 11459.02
+              "receivedAmount": 11462.89
             }
           },
           "promotions": "",
@@ -2760,7 +2703,7 @@
           "fee": 11900,
           "spread": 0,
           "appliedRate": 865,
-          "receivedAmount": 1140.81,
+          "receivedAmount": 1141.2,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -2772,7 +2715,7 @@
               "feeRate": 0.007,
               "spread": 0,
               "appliedRate": 865,
-              "receivedAmount": 338.28
+              "receivedAmount": 338.4
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -2782,7 +2725,7 @@
               "feeRate": 0.007,
               "spread": 0,
               "appliedRate": 865,
-              "receivedAmount": 1140.81
+              "receivedAmount": 1141.2
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -2792,7 +2735,7 @@
               "feeRate": 0.007,
               "spread": 0,
               "appliedRate": 865,
-              "receivedAmount": 3433.74
+              "receivedAmount": 3434.9
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -2802,7 +2745,7 @@
               "feeRate": 0.007,
               "spread": 0,
               "appliedRate": 865,
-              "receivedAmount": 5726.68
+              "receivedAmount": 5728.61
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -2812,7 +2755,7 @@
               "feeRate": 0.007,
               "spread": 0,
               "appliedRate": 865,
-              "receivedAmount": 11459.02
+              "receivedAmount": 11462.89
             }
           },
           "promotions": "",
@@ -2821,61 +2764,118 @@
           "foreignAmount": 1142.31
         },
         {
+          "id": "sentbe",
+          "name": "SentBe",
+          "kr": "센트비",
+          "supported": true,
+          "fee": 2500,
+          "spread": 1.156,
+          "appliedRate": 875,
+          "speed": "5분~2일",
+          "promotions": "",
+          "note": "스탠다드 ₩2500 / 익스프레스 ₩5000",
+          "source": "sentbe-api",
+          "tiers": {
+            "300000": {
+              "sendAmount": 300000,
+              "fee": 2500,
+              "spread": 1.156,
+              "appliedRate": 875,
+              "receivedAmount": 340,
+              "totalCost": 5968
+            },
+            "1000000": {
+              "sendAmount": 1000000,
+              "fee": 2500,
+              "spread": 1.156,
+              "appliedRate": 875,
+              "receivedAmount": 1140,
+              "totalCost": 14060
+            },
+            "3000000": {
+              "sendAmount": 3000000,
+              "fee": 2500,
+              "spread": 1.156,
+              "appliedRate": 875,
+              "receivedAmount": 3425.71,
+              "totalCost": 37180
+            },
+            "5000000": {
+              "sendAmount": 5000000,
+              "fee": 2500,
+              "spread": 1.156,
+              "appliedRate": 875,
+              "receivedAmount": 5711.43,
+              "totalCost": 60300
+            },
+            "10000000": {
+              "sendAmount": 10000000,
+              "fee": 2500,
+              "spread": 1.156,
+              "appliedRate": 875,
+              "receivedAmount": 11425.71,
+              "totalCost": 118100
+            }
+          },
+          "totalCost": 14060,
+          "foreignAmount": 1140
+        },
+        {
           "id": "hana",
           "name": "하나은행",
           "kr": "하나은행",
           "supported": true,
           "fee": 13000,
-          "spread": 0.999,
-          "appliedRate": 874,
+          "spread": 1,
+          "appliedRate": 875,
           "speed": "1~3일",
           "promotions": "인터넷뱅킹 환율우대 50%",
-          "note": "매매기준율 ₩865.55, 전신료 포함",
+          "note": "매매기준율 ₩866.06, 전신료 포함",
           "source": "hana-api",
           "tiers": {
             "300000": {
               "sendAmount": 300000,
               "fee": 13000,
-              "spread": 0.999,
-              "appliedRate": 874,
-              "receivedAmount": 328.38,
-              "totalCost": 15997
+              "spread": 1,
+              "appliedRate": 875,
+              "receivedAmount": 328,
+              "totalCost": 16000
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 13000,
-              "spread": 0.999,
-              "appliedRate": 874,
-              "receivedAmount": 1129.29,
-              "totalCost": 22990
+              "spread": 1,
+              "appliedRate": 875,
+              "receivedAmount": 1128,
+              "totalCost": 23000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 13000,
-              "spread": 0.999,
-              "appliedRate": 874,
-              "receivedAmount": 3417.62,
-              "totalCost": 42970
+              "spread": 1,
+              "appliedRate": 875,
+              "receivedAmount": 3413.71,
+              "totalCost": 43000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 13000,
-              "spread": 0.999,
-              "appliedRate": 874,
-              "receivedAmount": 5705.95,
-              "totalCost": 62950
+              "spread": 1,
+              "appliedRate": 875,
+              "receivedAmount": 5699.43,
+              "totalCost": 63000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 13000,
-              "spread": 0.999,
-              "appliedRate": 874,
-              "receivedAmount": 11426.77,
-              "totalCost": 112900
+              "spread": 1,
+              "appliedRate": 875,
+              "receivedAmount": 11413.71,
+              "totalCost": 113000
             }
           },
-          "totalCost": 22990,
-          "foreignAmount": 1129.29
+          "totalCost": 23000,
+          "foreignAmount": 1128
         },
         {
           "id": "shinhan",
@@ -2884,7 +2884,7 @@
           "supported": true,
           "fee": 18000,
           "spread": 1.75,
-          "appliedRate": 883,
+          "appliedRate": 880,
           "speed": "1~3일",
           "promotions": "",
           "note": "",
@@ -2894,51 +2894,51 @@
               "sendAmount": 300000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 883,
-              "receivedAmount": 319.37,
+              "appliedRate": 880,
+              "receivedAmount": 320.45,
               "totalCost": 23250
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 883,
-              "receivedAmount": 1112.12,
+              "appliedRate": 880,
+              "receivedAmount": 1115.91,
               "totalCost": 35500
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 883,
-              "receivedAmount": 3377.12,
+              "appliedRate": 880,
+              "receivedAmount": 3388.64,
               "totalCost": 70500
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 883,
-              "receivedAmount": 5642.13,
+              "appliedRate": 880,
+              "receivedAmount": 5661.36,
               "totalCost": 105500
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 18000,
               "spread": 1.75,
-              "appliedRate": 883,
-              "receivedAmount": 11304.64,
+              "appliedRate": 880,
+              "receivedAmount": 11343.18,
               "totalCost": 193000
             }
           },
           "totalCost": 35500,
-          "foreignAmount": 1112.12
+          "foreignAmount": 1115.91
         }
       ]
     },
     "CAD": {
       "midRate": 923,
-      "fetchedAt": "2026-12-11T12:43:32.642Z",
+      "fetchedAt": "2026-12-12T12:54:28.596Z",
       "services": [
         {
           "id": "wirebarley",
@@ -3117,9 +3117,9 @@
           "kr": "모인",
           "supported": true,
           "fee": 11000,
-          "spread": 0.108,
-          "appliedRate": 924,
-          "receivedAmount": 1069.7,
+          "spread": 0,
+          "appliedRate": 922,
+          "receivedAmount": 1071.37,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -3129,9 +3129,9 @@
               "fixedFee": 4000,
               "flexibleFee": 2100,
               "feeRate": 0.007,
-              "spread": 0.108,
-              "appliedRate": 924,
-              "receivedAmount": 317.88
+              "spread": 0,
+              "appliedRate": 922,
+              "receivedAmount": 318.38
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -3139,9 +3139,9 @@
               "fixedFee": 4000,
               "flexibleFee": 7000,
               "feeRate": 0.007,
-              "spread": 0.108,
-              "appliedRate": 924,
-              "receivedAmount": 1069.7
+              "spread": 0,
+              "appliedRate": 922,
+              "receivedAmount": 1071.37
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -3149,9 +3149,9 @@
               "fixedFee": 4000,
               "flexibleFee": 21000,
               "feeRate": 0.007,
-              "spread": 0.108,
-              "appliedRate": 924,
-              "receivedAmount": 3217.76
+              "spread": 0,
+              "appliedRate": 922,
+              "receivedAmount": 3222.77
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -3159,9 +3159,9 @@
               "fixedFee": 4000,
               "flexibleFee": 35000,
               "feeRate": 0.007,
-              "spread": 0.108,
-              "appliedRate": 924,
-              "receivedAmount": 5365.82
+              "spread": 0,
+              "appliedRate": 922,
+              "receivedAmount": 5374.17
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -3169,15 +3169,15 @@
               "fixedFee": 4000,
               "flexibleFee": 70000,
               "feeRate": 0.007,
-              "spread": 0.108,
-              "appliedRate": 924,
-              "receivedAmount": 10735.97
+              "spread": 0,
+              "appliedRate": 922,
+              "receivedAmount": 10752.68
             }
           },
           "promotions": "",
           "note": "수수료율 0.7%",
-          "totalCost": 12080,
-          "foreignAmount": 1070.35
+          "totalCost": 11000,
+          "foreignAmount": 1072.67
         },
         {
           "id": "toss",
@@ -3185,9 +3185,9 @@
           "kr": "토스",
           "supported": true,
           "fee": 11000,
-          "spread": 0.108,
-          "appliedRate": 924,
-          "receivedAmount": 1069.7,
+          "spread": 0,
+          "appliedRate": 922,
+          "receivedAmount": 1071.37,
           "speed": "수 시간~1일",
           "source": "moin-api",
           "tiers": {
@@ -3197,9 +3197,9 @@
               "fixedFee": 4000,
               "flexibleFee": 2100,
               "feeRate": 0.007,
-              "spread": 0.108,
-              "appliedRate": 924,
-              "receivedAmount": 317.88
+              "spread": 0,
+              "appliedRate": 922,
+              "receivedAmount": 318.38
             },
             "1000000": {
               "sendAmount": 1000000,
@@ -3207,9 +3207,9 @@
               "fixedFee": 4000,
               "flexibleFee": 7000,
               "feeRate": 0.007,
-              "spread": 0.108,
-              "appliedRate": 924,
-              "receivedAmount": 1069.7
+              "spread": 0,
+              "appliedRate": 922,
+              "receivedAmount": 1071.37
             },
             "3000000": {
               "sendAmount": 3000000,
@@ -3217,9 +3217,9 @@
               "fixedFee": 4000,
               "flexibleFee": 21000,
               "feeRate": 0.007,
-              "spread": 0.108,
-              "appliedRate": 924,
-              "receivedAmount": 3217.76
+              "spread": 0,
+              "appliedRate": 922,
+              "receivedAmount": 3222.77
             },
             "5000000": {
               "sendAmount": 5000000,
@@ -3227,9 +3227,9 @@
               "fixedFee": 4000,
               "flexibleFee": 35000,
               "feeRate": 0.007,
-              "spread": 0.108,
-              "appliedRate": 924,
-              "receivedAmount": 5365.82
+              "spread": 0,
+              "appliedRate": 922,
+              "receivedAmount": 5374.17
             },
             "10000000": {
               "sendAmount": 10000000,
@@ -3237,15 +3237,15 @@
               "fixedFee": 4000,
               "flexibleFee": 70000,
               "feeRate": 0.007,
-              "spread": 0.108,
-              "appliedRate": 924,
-              "receivedAmount": 10735.97
+              "spread": 0,
+              "appliedRate": 922,
+              "receivedAmount": 10752.68
             }
           },
           "promotions": "",
           "note": "모인 연동, 동일 환율",
-          "totalCost": 12080,
-          "foreignAmount": 1070.35
+          "totalCost": 11000,
+          "foreignAmount": 1072.67
         },
         {
           "id": "sentbe",
@@ -3253,8 +3253,8 @@
           "kr": "센트비",
           "supported": true,
           "fee": 2500,
-          "spread": 1.083,
-          "appliedRate": 933,
+          "spread": 0.975,
+          "appliedRate": 932,
           "speed": "5분~2일",
           "promotions": "",
           "note": "스탠다드 ₩2500 / 익스프레스 ₩5000",
@@ -3263,46 +3263,46 @@
             "300000": {
               "sendAmount": 300000,
               "fee": 2500,
-              "spread": 1.083,
-              "appliedRate": 933,
-              "receivedAmount": 318.86,
-              "totalCost": 5749
+              "spread": 0.975,
+              "appliedRate": 932,
+              "receivedAmount": 319.21,
+              "totalCost": 5425
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 2500,
-              "spread": 1.083,
-              "appliedRate": 933,
-              "receivedAmount": 1069.13,
-              "totalCost": 13330
+              "spread": 0.975,
+              "appliedRate": 932,
+              "receivedAmount": 1070.28,
+              "totalCost": 12250
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 2500,
-              "spread": 1.083,
-              "appliedRate": 933,
-              "receivedAmount": 3212.75,
-              "totalCost": 34990
+              "spread": 0.975,
+              "appliedRate": 932,
+              "receivedAmount": 3216.2,
+              "totalCost": 31750
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 2500,
-              "spread": 1.083,
-              "appliedRate": 933,
-              "receivedAmount": 5356.38,
-              "totalCost": 56650
+              "spread": 0.975,
+              "appliedRate": 932,
+              "receivedAmount": 5362.12,
+              "totalCost": 51250
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 2500,
-              "spread": 1.083,
-              "appliedRate": 933,
-              "receivedAmount": 10715.43,
-              "totalCost": 110800
+              "spread": 0.975,
+              "appliedRate": 932,
+              "receivedAmount": 10726.93,
+              "totalCost": 100000
             }
           },
-          "totalCost": 13330,
-          "foreignAmount": 1069.13
+          "totalCost": 12250,
+          "foreignAmount": 1070.28
         },
         {
           "id": "hana",
@@ -3310,56 +3310,56 @@
           "kr": "하나은행",
           "supported": true,
           "fee": 13000,
-          "spread": 0.999,
-          "appliedRate": 933,
+          "spread": 1,
+          "appliedRate": 932,
           "speed": "1~3일",
           "promotions": "인터넷뱅킹 환율우대 50%",
-          "note": "매매기준율 ₩923.91, 전신료 포함",
+          "note": "매매기준율 ₩923, 전신료 포함",
           "source": "hana-api",
           "tiers": {
             "300000": {
               "sendAmount": 300000,
               "fee": 13000,
-              "spread": 0.999,
-              "appliedRate": 933,
-              "receivedAmount": 307.61,
-              "totalCost": 15997
+              "spread": 1,
+              "appliedRate": 932,
+              "receivedAmount": 307.94,
+              "totalCost": 16000
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 13000,
-              "spread": 0.999,
-              "appliedRate": 933,
-              "receivedAmount": 1057.88,
-              "totalCost": 22990
+              "spread": 1,
+              "appliedRate": 932,
+              "receivedAmount": 1059.01,
+              "totalCost": 23000
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 13000,
-              "spread": 0.999,
-              "appliedRate": 933,
-              "receivedAmount": 3201.5,
-              "totalCost": 42970
+              "spread": 1,
+              "appliedRate": 932,
+              "receivedAmount": 3204.94,
+              "totalCost": 43000
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 13000,
-              "spread": 0.999,
-              "appliedRate": 933,
-              "receivedAmount": 5345.12,
-              "totalCost": 62950
+              "spread": 1,
+              "appliedRate": 932,
+              "receivedAmount": 5350.86,
+              "totalCost": 63000
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 13000,
-              "spread": 0.999,
-              "appliedRate": 933,
-              "receivedAmount": 10704.18,
-              "totalCost": 112900
+              "spread": 1,
+              "appliedRate": 932,
+              "receivedAmount": 10715.67,
+              "totalCost": 113000
             }
           },
-          "totalCost": 22990,
-          "foreignAmount": 1057.88
+          "totalCost": 23000,
+          "foreignAmount": 1059.01
         },
         {
           "id": "shinhan",
@@ -3422,7 +3422,7 @@
     },
     "SGD": {
       "midRate": 1022,
-      "fetchedAt": "2026-12-11T12:43:32.642Z",
+      "fetchedAt": "2026-12-12T12:54:28.596Z",
       "services": [
         {
           "id": "wirebarley",
@@ -3596,13 +3596,149 @@
           "foreignAmount": 968.84
         },
         {
+          "id": "moin",
+          "name": "MOIN",
+          "kr": "모인",
+          "supported": true,
+          "fee": 13000,
+          "spread": 0.098,
+          "appliedRate": 1023,
+          "receivedAmount": 963.45,
+          "speed": "수 시간~1일",
+          "source": "moin-api",
+          "tiers": {
+            "300000": {
+              "sendAmount": 300000,
+              "fee": 4600,
+              "fixedFee": 1000,
+              "flexibleFee": 3600,
+              "feeRate": 0.012,
+              "spread": 0.098,
+              "appliedRate": 1023,
+              "receivedAmount": 288.35
+            },
+            "1000000": {
+              "sendAmount": 1000000,
+              "fee": 13000,
+              "fixedFee": 1000,
+              "flexibleFee": 12000,
+              "feeRate": 0.012,
+              "spread": 0.098,
+              "appliedRate": 1023,
+              "receivedAmount": 963.45
+            },
+            "3000000": {
+              "sendAmount": 3000000,
+              "fee": 37000,
+              "fixedFee": 1000,
+              "flexibleFee": 36000,
+              "feeRate": 0.012,
+              "spread": 0.098,
+              "appliedRate": 1023,
+              "receivedAmount": 2892.3
+            },
+            "5000000": {
+              "sendAmount": 5000000,
+              "fee": 61000,
+              "fixedFee": 1000,
+              "flexibleFee": 60000,
+              "feeRate": 0.012,
+              "spread": 0.098,
+              "appliedRate": 1023,
+              "receivedAmount": 4821.15
+            },
+            "10000000": {
+              "sendAmount": 10000000,
+              "fee": 121000,
+              "fixedFee": 1000,
+              "flexibleFee": 120000,
+              "feeRate": 0.012,
+              "spread": 0.098,
+              "appliedRate": 1023,
+              "receivedAmount": 9643.28
+            }
+          },
+          "promotions": "",
+          "note": "수수료율 1.2%",
+          "totalCost": 13980,
+          "foreignAmount": 964.81
+        },
+        {
+          "id": "toss",
+          "name": "토스",
+          "kr": "토스",
+          "supported": true,
+          "fee": 13000,
+          "spread": 0.098,
+          "appliedRate": 1023,
+          "receivedAmount": 963.45,
+          "speed": "수 시간~1일",
+          "source": "moin-api",
+          "tiers": {
+            "300000": {
+              "sendAmount": 300000,
+              "fee": 4600,
+              "fixedFee": 1000,
+              "flexibleFee": 3600,
+              "feeRate": 0.012,
+              "spread": 0.098,
+              "appliedRate": 1023,
+              "receivedAmount": 288.35
+            },
+            "1000000": {
+              "sendAmount": 1000000,
+              "fee": 13000,
+              "fixedFee": 1000,
+              "flexibleFee": 12000,
+              "feeRate": 0.012,
+              "spread": 0.098,
+              "appliedRate": 1023,
+              "receivedAmount": 963.45
+            },
+            "3000000": {
+              "sendAmount": 3000000,
+              "fee": 37000,
+              "fixedFee": 1000,
+              "flexibleFee": 36000,
+              "feeRate": 0.012,
+              "spread": 0.098,
+              "appliedRate": 1023,
+              "receivedAmount": 2892.3
+            },
+            "5000000": {
+              "sendAmount": 5000000,
+              "fee": 61000,
+              "fixedFee": 1000,
+              "flexibleFee": 60000,
+              "feeRate": 0.012,
+              "spread": 0.098,
+              "appliedRate": 1023,
+              "receivedAmount": 4821.15
+            },
+            "10000000": {
+              "sendAmount": 10000000,
+              "fee": 121000,
+              "fixedFee": 1000,
+              "flexibleFee": 120000,
+              "feeRate": 0.012,
+              "spread": 0.098,
+              "appliedRate": 1023,
+              "receivedAmount": 9643.28
+            }
+          },
+          "promotions": "",
+          "note": "모인 연동, 동일 환율",
+          "totalCost": 13980,
+          "foreignAmount": 964.81
+        },
+        {
           "id": "sentbe",
           "name": "SentBe",
           "kr": "센트비",
           "supported": true,
           "fee": 2500,
-          "spread": 0.978,
-          "appliedRate": 1032,
+          "spread": 1.174,
+          "appliedRate": 1034,
           "speed": "5분~2일",
           "promotions": "",
           "note": "스탠다드 ₩2500 / 익스프레스 ₩5000",
@@ -3611,182 +3747,46 @@
             "300000": {
               "sendAmount": 300000,
               "fee": 2500,
-              "spread": 0.978,
-              "appliedRate": 1032,
-              "receivedAmount": 288.28,
-              "totalCost": 5434
+              "spread": 1.174,
+              "appliedRate": 1034,
+              "receivedAmount": 287.72,
+              "totalCost": 6022
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 2500,
-              "spread": 0.978,
-              "appliedRate": 1032,
-              "receivedAmount": 966.57,
-              "totalCost": 12280
+              "spread": 1.174,
+              "appliedRate": 1034,
+              "receivedAmount": 964.7,
+              "totalCost": 14240
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 2500,
-              "spread": 0.978,
-              "appliedRate": 1032,
-              "receivedAmount": 2904.55,
-              "totalCost": 31840
+              "spread": 1.174,
+              "appliedRate": 1034,
+              "receivedAmount": 2898.94,
+              "totalCost": 37720
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 2500,
-              "spread": 0.978,
-              "appliedRate": 1032,
-              "receivedAmount": 4842.54,
-              "totalCost": 51400
+              "spread": 1.174,
+              "appliedRate": 1034,
+              "receivedAmount": 4833.17,
+              "totalCost": 61200
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 2500,
-              "spread": 0.978,
-              "appliedRate": 1032,
-              "receivedAmount": 9687.5,
-              "totalCost": 100300
+              "spread": 1.174,
+              "appliedRate": 1034,
+              "receivedAmount": 9668.76,
+              "totalCost": 119900
             }
           },
-          "totalCost": 12280,
-          "foreignAmount": 966.57
-        },
-        {
-          "id": "moin",
-          "name": "MOIN",
-          "kr": "모인",
-          "supported": true,
-          "fee": 13000,
-          "spread": 0,
-          "appliedRate": 1022,
-          "receivedAmount": 964.19,
-          "speed": "수 시간~1일",
-          "source": "moin-api",
-          "tiers": {
-            "300000": {
-              "sendAmount": 300000,
-              "fee": 4600,
-              "fixedFee": 1000,
-              "flexibleFee": 3600,
-              "feeRate": 0.012,
-              "spread": 0,
-              "appliedRate": 1022,
-              "receivedAmount": 288.57
-            },
-            "1000000": {
-              "sendAmount": 1000000,
-              "fee": 13000,
-              "fixedFee": 1000,
-              "flexibleFee": 12000,
-              "feeRate": 0.012,
-              "spread": 0,
-              "appliedRate": 1022,
-              "receivedAmount": 964.19
-            },
-            "3000000": {
-              "sendAmount": 3000000,
-              "fee": 37000,
-              "fixedFee": 1000,
-              "flexibleFee": 36000,
-              "feeRate": 0.012,
-              "spread": 0,
-              "appliedRate": 1022,
-              "receivedAmount": 2894.53
-            },
-            "5000000": {
-              "sendAmount": 5000000,
-              "fee": 61000,
-              "fixedFee": 1000,
-              "flexibleFee": 60000,
-              "feeRate": 0.012,
-              "spread": 0,
-              "appliedRate": 1022,
-              "receivedAmount": 4824.87
-            },
-            "10000000": {
-              "sendAmount": 10000000,
-              "fee": 121000,
-              "fixedFee": 1000,
-              "flexibleFee": 120000,
-              "feeRate": 0.012,
-              "spread": 0,
-              "appliedRate": 1022,
-              "receivedAmount": 9650.71
-            }
-          },
-          "promotions": "",
-          "note": "수수료율 1.2%",
-          "totalCost": 13000,
-          "foreignAmount": 965.75
-        },
-        {
-          "id": "toss",
-          "name": "토스",
-          "kr": "토스",
-          "supported": true,
-          "fee": 13000,
-          "spread": 0,
-          "appliedRate": 1022,
-          "receivedAmount": 964.19,
-          "speed": "수 시간~1일",
-          "source": "moin-api",
-          "tiers": {
-            "300000": {
-              "sendAmount": 300000,
-              "fee": 4600,
-              "fixedFee": 1000,
-              "flexibleFee": 3600,
-              "feeRate": 0.012,
-              "spread": 0,
-              "appliedRate": 1022,
-              "receivedAmount": 288.57
-            },
-            "1000000": {
-              "sendAmount": 1000000,
-              "fee": 13000,
-              "fixedFee": 1000,
-              "flexibleFee": 12000,
-              "feeRate": 0.012,
-              "spread": 0,
-              "appliedRate": 1022,
-              "receivedAmount": 964.19
-            },
-            "3000000": {
-              "sendAmount": 3000000,
-              "fee": 37000,
-              "fixedFee": 1000,
-              "flexibleFee": 36000,
-              "feeRate": 0.012,
-              "spread": 0,
-              "appliedRate": 1022,
-              "receivedAmount": 2894.53
-            },
-            "5000000": {
-              "sendAmount": 5000000,
-              "fee": 61000,
-              "fixedFee": 1000,
-              "flexibleFee": 60000,
-              "feeRate": 0.012,
-              "spread": 0,
-              "appliedRate": 1022,
-              "receivedAmount": 4824.87
-            },
-            "10000000": {
-              "sendAmount": 10000000,
-              "fee": 121000,
-              "fixedFee": 1000,
-              "flexibleFee": 120000,
-              "feeRate": 0.012,
-              "spread": 0,
-              "appliedRate": 1022,
-              "receivedAmount": 9650.71
-            }
-          },
-          "promotions": "",
-          "note": "모인 연동, 동일 환율",
-          "totalCost": 13000,
-          "foreignAmount": 965.75
+          "totalCost": 14240,
+          "foreignAmount": 964.7
         },
         {
           "id": "hana",
@@ -3795,55 +3795,55 @@
           "supported": true,
           "fee": 13000,
           "spread": 0.999,
-          "appliedRate": 1033,
+          "appliedRate": 1034,
           "speed": "1~3일",
           "promotions": "인터넷뱅킹 환율우대 50%",
-          "note": "매매기준율 ₩1,022.65, 전신료 포함",
+          "note": "매매기준율 ₩1,023.71, 전신료 포함",
           "source": "hana-api",
           "tiers": {
             "300000": {
               "sendAmount": 300000,
               "fee": 13000,
               "spread": 0.999,
-              "appliedRate": 1033,
-              "receivedAmount": 277.83,
+              "appliedRate": 1034,
+              "receivedAmount": 277.56,
               "totalCost": 15997
             },
             "1000000": {
               "sendAmount": 1000000,
               "fee": 13000,
               "spread": 0.999,
-              "appliedRate": 1033,
-              "receivedAmount": 955.47,
+              "appliedRate": 1034,
+              "receivedAmount": 954.55,
               "totalCost": 22990
             },
             "3000000": {
               "sendAmount": 3000000,
               "fee": 13000,
               "spread": 0.999,
-              "appliedRate": 1033,
-              "receivedAmount": 2891.58,
+              "appliedRate": 1034,
+              "receivedAmount": 2888.78,
               "totalCost": 42970
             },
             "5000000": {
               "sendAmount": 5000000,
               "fee": 13000,
               "spread": 0.999,
-              "appliedRate": 1033,
-              "receivedAmount": 4827.69,
+              "appliedRate": 1034,
+              "receivedAmount": 4823.02,
               "totalCost": 62950
             },
             "10000000": {
               "sendAmount": 10000000,
               "fee": 13000,
               "spread": 0.999,
-              "appliedRate": 1033,
-              "receivedAmount": 9667.96,
+              "appliedRate": 1034,
+              "receivedAmount": 9658.61,
               "totalCost": 112900
             }
           },
           "totalCost": 22990,
-          "foreignAmount": 955.47
+          "foreignAmount": 954.55
         },
         {
           "id": "shinhan",
